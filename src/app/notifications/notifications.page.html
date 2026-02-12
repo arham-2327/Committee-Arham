@@ -1,0 +1,175 @@
+<ion-header >
+  <ion-toolbar class="app-bg px-3" >
+  <div class="custom-toolbar" > 
+    <ion-buttons slot="start" >
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+    <ion-title  > <p class="m-0 text-center text-[16px]">Notifications</p>  </ion-title>
+  </div>
+  </ion-toolbar>
+</ion-header>
+
+
+
+<ion-content [fullscreen]="true" class="app-bg ion-padding"   >
+ 
+  
+
+    <ion-segment mode="ios">
+  <ion-segment-button value="first" content-id="first">
+    <ion-label class="font-normal" >Read</ion-label>
+  </ion-segment-button>
+  <ion-segment-button value="second" content-id="second" (click)="Unread()" >
+    <div class="flex gap-2 items-center">
+    <ion-label class="font-normal">Unread</ion-label>
+     <ion-badge *ngIf="isUnreadActive == false " class="py-[8px] px-[8px] text-black" >{{UnreadNotifications.length}}</ion-badge>
+     </div>
+    </ion-segment-button>
+  
+</ion-segment>
+<ion-segment-view>
+  <ion-segment-content id="first">
+   
+   <div>
+<div *ngIf="ReadNotifications.length > 0 " class="notification-div flex flex-col "  >  
+  <ion-card (click)="goToNotificationDetail()"  *ngFor="let notification of ReadNotifications"  class=" flex items-center gap-3 ion-padding mt-5 bg-[#F9FAFB] shadow-none" style="padding-left:10px!important;padding-right: 10px; padding-top: 7px; padding-bottom: 7px; "  >  
+  <div style="width: 14%;" >   
+    <div *ngIf="notification.status == 'success' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#DEF8E3', 'color': 'green'}"   >
+    <ion-icon name="checkmark" style="font-size: 25px;"   ></ion-icon>
+     </div>
+     
+     <div *ngIf="notification.status == 'failure' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#FEE2E6', 'color': '#CF6668'}"   >
+    <ion-icon name="alert-outline" style="font-size: 25px;"   ></ion-icon>
+     </div>
+    
+  </div>
+    <div style="width: 86%;"  >
+      <h6 class="notification-header m-0 black !font-normal"  > {{notification.subject}} </h6>
+      <p class="notification-detail m-0" > {{notification.notes}} </p>
+      <p class="notification-time m-0 " > {{notification.created_at }} </p>
+    </div>
+
+ </ion-card>
+
+ 
+</div>
+ 
+ <div class="text-center mt-10 h-100 flex items-center justify-center "  *ngIf="ReadNotifications.length == 0 " >
+   <p class="m-0" > No Read Notifications </p> 
+ </div>
+
+</div>
+
+ 
+
+ </ion-segment-content>
+  <ion-segment-content id="second">
+ 
+    <p class="text-[12px] text-end mt-3" >Mark All As Read</p> 
+
+       <div>
+<div *ngIf="ReadNotifications.length > 0 " class="notification-div flex flex-col "  >  
+  <ion-card *ngFor="let notification of UnreadNotifications"  class=" mt-5 bg-[#F9FAFB] shadow-none " style="padding-left:10px!important;padding-right: 10px; padding-top: 7px; padding-bottom: 3px; "  >  
+  <div class="flex items-center gap-3" >
+    <div style="width: 14%;" >   
+    <div *ngIf="notification.status == 'success' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#DEF8E3', 'color': 'green'}"   >
+    <ion-icon name="checkmark" style="font-size: 25px;"   ></ion-icon>
+     </div>
+     
+     <div *ngIf="notification.status == 'failure' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#FEE2E6', 'color': '#CF6668'}"   >
+    <ion-icon name="alert-outline" style="font-size: 25px;"   ></ion-icon>
+     </div>
+    
+  </div>
+    <div style="width: 86%;"  >
+      <h6 class="notification-header m-0 !font-normal" style="color: black;" > {{notification.subject}} </h6>
+      <p class="notification-detail m-0" > {{notification.notes}} </p>
+      <p class="notification-time m-0 " > {{notification.created_at }} </p>
+      <!-- <p class="text-end text-[12px]"  >Mark As Read</p> -->
+    </div>
+ </div>
+
+     <p class="text-end text-[12px] m-0"  > Mark As Read </p>
+      
+ </ion-card>
+
+ 
+</div>
+ 
+ <div class="text-center mt-10 h-100 flex items-center justify-center "  *ngIf="UnreadNotifications.length == 0 " >
+   <p class="m-0" > No Unread Notifications </p> 
+ </div>
+
+</div>
+
+  </ion-segment-content>
+ 
+</ion-segment-view>
+
+
+</ion-content>
+
+
+
+
+
+
+
+
+
+
+<!-- <ion-buttons style=" height: 50px; border-radius: 30px; background:white;" class="mx-5 px-1 py-1" >
+     <ion-col (click)="read()" [ngClass]="{'active':isReadActive}"  class="flex items-center justify-center" size="6" style=" height: 40px; border-radius: 30px; " >
+       
+      <p class="m-0 text-sm"  >Read</p>
+
+     </ion-col>
+
+     <ion-col (click)="unread()"  [ngClass]="{'active':!isReadActive}" class="flex items-center justify-center" size="6" style=" height: 40px; border-radius: 30px;  " >
+      <p class="m-0 text-sm"  >Unread</p>
+     </ion-col>
+  </ion-buttons>
+  
+
+   <section class="mx-6 pb-5" *ngIf="isReadActive"  >
+
+<div *ngFor="let notification of ReadNotifications"   >
+<div *ngIf="ReadNotifications.length > 0 " class="notification-div"  >  
+  <div class="pt-5  flex items-center gap-3" >  
+  <div style="width: 14%;" >   
+    <div *ngIf="notification.status == 'delivered' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#DEF8E3', 'color': 'green'}"   >
+    <ion-icon name="checkmark" style="font-size: 25px;"   ></ion-icon>
+     </div>
+     <div *ngIf="notification.status == 'shipped' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#EAE8FD', 'color': '#667CD8'}"   >
+    <ion-icon name="pricetag" style="font-size: 25px;"   ></ion-icon>
+     </div>
+     <div *ngIf="notification.status == 'failure' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#FEE2E6', 'color': '#CF6668'}"   >
+    <ion-icon name="alert-outline" style="font-size: 25px;"   ></ion-icon>
+     </div>
+    <div *ngIf="notification.status == 'promotion' "  class="notification-icon-div flex items-center justify-center "   [ngStyle]="{'background-color': '#FFF0D8', 'color': '#C99E5C'}" >
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-percent-icon lucide-percent"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+     </div>  
+  </div>
+    <div style="width: 86%;"  >
+      <h6 class="notification-header m-0" > {{notification.subject}} </h6>
+      <p class="notification-detail m-0" > {{notification.notes}} </p>
+      <p class="notification-time m-0 pb-1" > {{notification.created_at }} </p>
+    </div>
+
+ </div>
+
+ 
+</div>
+
+
+
+</div>
+
+  <div *ngIf="ReadNotifications.length == 0"  class="text-center pt-10" >
+  <ion-label class="dark-green not-found"  > No Read Notifications </ion-label>
+ </div>
+
+
+ </section> -->

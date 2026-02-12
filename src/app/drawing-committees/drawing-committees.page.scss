@@ -1,0 +1,146 @@
+
+.select-turns{
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    padding: 5px;
+}
+option{
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.white{
+    color:white !important;
+}
+.black{
+ color: black !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+.p-0{
+    padding: 0 !important;
+}
+
+.profile-pic-div
+{
+    height: 50px; width: 50px;  border: 1px solid grey; 
+}
+
+.green-btn{
+    background:#DCFCE7;
+    color:green;
+    border-radius: 0px 12px;
+}
+.blue-btn
+{
+   color: #155DFC;
+   background: #DDEAFA;
+   border-radius: 0px 12px;
+}
+// .silver-btn{
+//     background:silver;
+//     color:black;
+//     border-radius: 0px 14px;
+// }
+// .secondary-btn{
+//     background:#0CD1E8;
+//     color:black;
+//     border-radius: 0px 14px;
+// }
+// .green-btn{
+//     background:#3CB77E;
+//     color:black;
+//     border-radius: 0px 14px;
+// }
+
+// .turn-item{
+//     border: 1px solid lightgray;
+//     border-radius: 7px;
+// }
+
+
+
+/* parent item: subtle card feel */
+.turns-item {
+  --background: #fff;
+  --padding-start: 12px;
+  --inner-padding-end: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin: 8px 0;
+  box-shadow: 0 6px 18px rgba(2,6,23,.06);
+}
+
+/* POPUP CONTAINER */
+ion-popover.turns-popover::part(content) {
+  width: min(92vw, 360px);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 14px 30px rgba(2,6,23,.18);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+/* inner list spacing */
+.turns-popover ion-select-popover {
+  padding: 8px;
+}
+
+/* list bg transparent for card look */
+.turns-popover ion-list {
+  background: transparent !important;
+}
+
+/* each option becomes a pill-row card */
+.turns-popover .select-interface-option {
+  margin: 6px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #0f172a;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+
+/* hover/pressed */
+.turns-popover .select-interface-option:hover {
+  box-shadow: 0 6px 14px rgba(2,6,23,.06);
+}
+.turns-popover .select-interface-option:active {
+  transform: translateY(1px);
+}
+
+/* selected state (with subtle green) */
+.turns-popover .select-interface-option[selected] {
+  background: #ecfdf5;
+  border-color: #bbf7d0;
+  color: #065f46;
+}
+
+/* tick icon color (md platform) */
+.turns-popover .select-interface-option .select-interface-option-icon {
+  color: #10b981 !important;
+}
+
+/* popover arrow (iOS) hidden for flat card look */
+.turns-popover::part(arrow) { display: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

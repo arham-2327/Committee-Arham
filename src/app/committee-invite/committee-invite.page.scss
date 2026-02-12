@@ -1,0 +1,27 @@
+
+.p-0{
+  padding: 0 !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+
+.active
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DCFCE7; color: green; border-radius: 0px 14px;
+}
+.inactive 
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DDEAFA; color: #155DFC; border-radius: 0px 14px;
+}
+.finished
+{
+    position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #F3E8FF; color: #7239EB; border-radius: 0px 14px; 
+}
+
+ion-button{
+    --border-radius:12px;
+}
+.reject{
+    --background:#FEE2E2;
+}

@@ -1,0 +1,122 @@
+<ion-header>
+  <ion-toolbar class="px-3 app-bg" >
+    <div class="custom-toolbar" >
+    
+      <ion-buttons slot="start">
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+    <ion-title  > <p class="m-0 text-center text-[16px]" >Create A Committee</p> </ion-title>
+  </div>
+  </ion-toolbar>
+</ion-header>
+
+
+
+
+<ion-content [fullscreen]="true" class="ion-padding app-bg">
+  
+ <ion-list class="!flex !flex-col !gap-[20px] !pb-[30px] !bg-[#FFFFFF]" >
+  
+  <ion-input type="text" [(ngModel)]="newCommittee.name" placeholder="Committee Name" >
+    <ion-icon slot="start" name="person" ></ion-icon> 
+  </ion-input>
+
+  <ion-input type="number" [(ngModel)]="newCommittee.total_amount" placeholder="Committee Amount" >
+    <ion-icon slot="start" name="cash"></ion-icon> 
+  </ion-input>
+
+  <ion-radio-group class="custom-radio !flex !items-center !justify-evenly"  [(ngModel)]="newCommittee.type" (ionChange)="onRadioChange($event)" >
+  
+    <ion-radio  labelPlacement="end" value="daily" >Daily</ion-radio>
+     <ion-radio  labelPlacement="end" value="weekly" style="margin-left: 20px;" >Weekly</ion-radio>
+    <ion-radio  labelPlacement="end" value="monthly" style="margin-left: 20px;" >Monthly</ion-radio>
+  
+</ion-radio-group>
+
+  <ion-input type="number" [(ngModel)]="newCommittee.participants"  placeholder="Total Participants" >
+    <ion-icon slot="start" name="people"></ion-icon> 
+  </ion-input>
+  
+   <ion-input type="number" [(ngModel)]="newCommittee.months_duration"  placeholder="Total Months" >
+    <ion-icon slot="start" name="calendar"></ion-icon> 
+  </ion-input>
+    
+  <ion-input  type="number" [(ngModel)]="newCommittee.monthly_amount"  placeholder="Monthly Amount" >
+    <ion-icon slot="start" name="calendar"></ion-icon> 
+  </ion-input>
+
+  <ion-input *ngIf="dailyAmount && !weeklyAmount" [(ngModel)]="newCommittee.daily_amount" type="number" placeholder="Daily Amount" >
+    <ion-icon slot="start" name="calendar-number"></ion-icon> 
+  </ion-input>
+
+  <ion-input *ngIf="weeklyAmount && !dailyAmount" type="number" [(ngModel)]="newCommittee.weekly_amount" placeholder="Weekly Amount" >
+    <ion-icon slot="start" name="calendar-number"></ion-icon> 
+  </ion-input>
+ 
+  <ion-input type="number" [(ngModel)]="newCommittee.my_committees" placeholder="My Committees e.g. 1,2,3,etc..." >
+    <ion-icon slot="start" name="dice"></ion-icon> 
+  </ion-input>
+
+  <ion-input [value]="newCommittee.start_date | date: 'dd-MMM-yyyy' " (click)="Open('start')"   placeholder="Starting Date" readonly >
+     <ion-icon  slot="start" name="calendar"></ion-icon>
+  </ion-input>
+
+  <ion-input [value]="newCommittee.end_date | date: 'dd-MMM-yyyy' " (click)="Open('end')"  placeholder="Ending Date" readonly >
+     <ion-icon slot="start" name="calendar-number"></ion-icon>
+  </ion-input>
+
+  <!-- <ion-input [value]="withdrawDisplay" (click)="Open('wd')" [(ngModel)]="newCommittee.withdrawal_date"  placeholder="Withdrawal Date" readonly >
+     <ion-icon slot="start" name="calendar"></ion-icon>
+  </ion-input> -->
+
+  <ion-modal [isOpen]="pickerOpen" (didDismiss)="pickerOpen=false" [breakpoints]="[0, 1.0, 1]" [initialBreakpoint]="0.6" >
+  <ng-template>
+    <ion-content style="--background:white" class="ion-padding" >
+
+        <div class="flex items-center justify-between pb-4" >
+      <ion-title> <p class="m-0 text-[18px] font-medium" >{{modalTitle}}</p> </ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="pickerOpen=false"> <p class="m-0 capitalize text-[15px] text-gray-500" >Close</p> </ion-button>
+        </ion-buttons>
+      </div>
+
+      <div >
+        <ion-datetime
+          presentation="date"
+          [ngModel] = " active === 'start' ? newCommittee.start_date : newCommittee.end_date"
+          (ngModelChange)=" active === 'start' ? (newCommittee.start_date = $event) : (newCommittee.end_date = $event)"
+          [min]="active === 'end' && newCommittee.start_date ? newCommittee.start_date : undefined "
+          [max]="maxDate"
+          class="custom-datetime"
+          handle="true"
+          >
+        </ion-datetime>
+
+        <!-- <ion-button expand="block" class="ion-margin-top" (click)="save()">
+          Use this date
+        </ion-button> -->
+      </div>
+    </ion-content>
+  </ng-template>
+</ion-modal>
+
+
+<ion-button expand="block"  class="create-committee" (click)="createCommittee()">
+    <p class="m-0 text-black capitalize font-normal">Create Committee</p>
+ </ion-button>
+
+   <!-- <ion-button expand="block" shape="round" class="create-committee mt-3" (click)="createCommittee()" >
+    <h5 class="m-0" >Create Committee</h5>
+  </ion-button> -->
+
+
+ </ion-list>
+
+
+
+
+
+
+</ion-content>

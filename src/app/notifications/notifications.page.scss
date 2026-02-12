@@ -1,0 +1,88 @@
+.black{
+  color: black;
+}
+.bg-white{
+    --background:white;
+}
+.notification-icon-div
+{
+    height: 42px ; width: 42px; border-radius: 50%;
+}
+.notification-header
+{
+    font-size: 15px;
+    line-height: 1.5;
+}
+.notification-detail
+{
+    font-size: 12px;;
+    color: grey;
+     line-height: 1.5;
+}
+.notification-time
+{
+    font-size: 12px;
+    line-height: 1.5;
+     color: silver;
+}
+
+
+ion-segment{
+    border-radius: 20px;
+    background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ion-segment-button{
+    padding: 5px 0px;
+   width: 50%;
+//    --indicator-color: #3CB77E;
+   --indicator-color: #DCFCE7;
+   --indicator-box-shadow:none;
+}
+
+   ion-segment-button.ios {
+    --color:black;
+    --color-checked:black;
+    --border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

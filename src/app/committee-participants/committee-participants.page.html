@@ -1,0 +1,122 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="app-bg px-3" >
+    <div class="custom-toolbar" >
+ 
+
+     <ion-buttons slot="start" >
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+    <ion-title  > <p class="m-0 text-center text-[16px]" > Committee Participants </p>  </ion-title>
+  </div> 
+  </ion-toolbar>
+</ion-header>
+
+
+
+<ion-content [fullscreen]="true" class="ion-padding app-bg">
+<div>
+  <div class="cards" *ngIf="participants.length > 0">
+    <ion-card class="ion-padding bg-[#F9FAFB] rounded-xl shadow-none"  *ngFor="let participant of participants; let i = index"  >
+      <div class="row">
+        <!-- Avatar -->
+        <div class="avatar rounded-xl">
+          <img class="img rounded-xl" [src]="participant.profile_pic" alt="avatar">
+        </div>
+
+        <!-- Info -->
+        <div class="info">
+          <h6 class="name !font-normal">{{ participant.name }}</h6>
+
+          <div class="flex items-center justify-between" >
+            <div class="line" >
+            <ion-icon name="mail" aria-hidden="true"></ion-icon>
+            <ion-text class="text ">{{ participant.email }}</ion-text>
+           </div>
+
+            <!-- <ion-icon name="ellipsis-vertical-outline"></ion-icon> -->
+          </div>
+
+          <div class="flex items-center justify-between" >
+            <div class="line" >
+            <ion-icon name="call" aria-hidden="true"></ion-icon>
+            <ion-text class="text">{{ participant.phone }}</ion-text>
+           </div>
+             
+            <ion-icon name="ellipsis-vertical-outline" 
+                    class="text-gray-700 text-xl opacity-80 hover:opacity-100 cursor-pointer"
+                    (click)="$event.stopPropagation(); openMenu($event, participant)">
+          </ion-icon>
+            
+          </div>
+
+          <!-- <div class="line">
+            <ion-icon name="call" aria-hidden="true"></ion-icon>
+            <ion-text class="text">{{ participant.phone }}</ion-text>
+          </div> -->
+        </div>
+
+        <!-- Action -->
+        <div class="actions absolute right-0 top-0 py-[6px] px-[10px]" style="border-radius: 0px 14px; color: green; background:#DCFCE7 ;" >
+          <div size="small"  class="added">
+            <p class="m-0">Added</p>
+          </div>
+        </div>
+      </div>
+
+  
+
+    </ion-card>
+  </div>
+
+  <div class="h-100 flex items-center justify-center" *ngIf="participants.length === 0">
+    <p>No Participants Found</p>
+  </div>
+</div>
+
+
+<ion-popover
+  [isOpen]="!!menuEvent"
+  [event]="menuEvent"
+  reference="event"
+  side="end"
+  alignment="end"
+  [showBackdrop]="true"
+  [backdropDismiss]="true"
+  [dismissOnSelect]="true"
+  (didDismiss)="closeMenu()"
+  style="
+    --min-width: 10rem;
+    --max-width: 10rem;
+    --background: #fff;
+    --border-radius: 14px;
+    --box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  "
+>
+  <ng-template>
+    <div class="py-1">
+      
+      <!-- <div
+        class="w-full flex items-center gap-2 px-3 py-2 rounded-lg text-blue-700"
+        (click)="resendInvite(selectedParticipant?.id)"
+      >
+        <ion-icon name="create-outline" class="text-[18px]"></ion-icon>
+        <span class="text-sm">Edit</span>
+      </div> -->
+
+      <div
+        class="w-full flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-red-50 text-red-600"
+        (click)="remove(selectedParticipant?.id)"
+      >
+        <ion-icon name="trash-outline" class="text-[18px]"></ion-icon>
+        <span class="text-sm">Remove</span>
+      </div>
+    </div>
+  </ng-template>
+</ion-popover>
+
+
+
+
+</ion-content>

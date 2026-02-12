@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="app-bg px-3" >
+    <div class="custom-toolbar" > 
+    <ion-buttons slot="start" >
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+    <ion-title  > <p class="m-0 text-center text-[16px]" >Notification Detail</p>  </ion-title>
+  </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="app-bg ion-padding">
+  
+    <section class=" pb-5"  >
+<div  >
+  <div *ngFor="let notification of NotificationDetails ; let i = index"  >
+    <div class="flex items-center justify-center mt-3" >
+     <div *ngIf="notification.status == 'Success' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#DEF8E3', 'color': 'green'}"   >
+    <ion-icon name="checkmark" class="notification-icon"   ></ion-icon>
+     </div>
+    
+     <div *ngIf="notification.status == 'Failure' "  class="notification-icon-div flex items-center justify-center "  [ngStyle]="{'background-color': '#FEE2E6', 'color': '#CF6668'}"   >
+    <ion-icon name="alert-outline" class="notification-icon"   ></ion-icon>
+     </div>
+    
+    </div>
+  
+  <h6 class="dark-green fs-3 m-0 !font-normal" style="margin-top:30px !important ; " >Status:</h6>  
+  <p class="m-0  fs-4 grey"    > {{notification.status}} </p>
+
+  <h6 class="dark-green fs-3 m-0 !font-normal" style="margin-top:20px !important ; " >Subject:</h6>  
+  <p class="m-0 fs-4 grey"   > {{notification.subject}} </p>
+ 
+  <h6 class="dark-green fs-3 m-0 !font-normal" style="margin-top:20px !important ; " >Description:</h6>  
+  <p class="m-0 fs-4 grey"  > {{notification.description}} </p>
+
+  <h6 class="dark-green fs-3 m-0 !font-normal" style="margin-top:20px !important ; " >Received Time:</h6>  
+  <p class="m-0 fs-4 grey"  > {{notification.receivedTime}} </p>  
+
+  </div> 
+</div>
+
+
+
+</section>  
+
+
+</ion-content>

@@ -1,0 +1,93 @@
+
+.p-0{
+  padding: 0 !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+
+.white{
+    color: white !important;
+}
+.bg-white
+{
+  --background:white
+}
+.darkgrey{
+  color: darkgrey;
+}
+.grey{
+  color: grey;
+}
+
+ion-segment{
+    border-radius: 20px;
+    background: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ion-segment-button{
+    padding: 5px 0px;
+   width: 110px;
+  //  --indicator-color: #3CB77E;
+   --indicator-color: #DCFCE7;
+   --indicator-box-shadow:none;
+}
+
+  ion-segment-button.ios {
+    --color: black;
+    --color-checked:black;
+    --border-radius: 20px;
+}
+
+
+
+.active
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DCFCE7; color: green; border-radius: 0px 14px;
+}
+.inactive 
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DDEAFA; color: #155DFC; border-radius: 0px 14px;
+}
+.finished
+{
+    position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #F3E8FF; color: #7239EB; border-radius: 0px 14px; 
+}
+
+//////////////////  ion-select popover ///////////////////
+
+.turns-item {
+  --background: #fff;
+  --padding-start: 12px;
+  --inner-padding-end: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-top:12px
+}
+
+
+
+.custom-datetime
+{
+  --ion-color-primary: green; --ion-color-primary-contrast: #ffffff;
+}
+
+.proof-image{
+    color: grey;
+    font-size: 80px;
+    object-fit: cover;
+}
+
+.attachment-image
+{
+    height: 100%; width: 100%; object-fit: cover;border-radius: 15px; 
+}
+
+ion-modal.payCommittee
+{
+   --border-radius: 14px 14px 0px 0px;
+}
+

@@ -1,0 +1,597 @@
+<ion-header >
+  <ion-toolbar class="app-bg px-3  "  >
+ 
+    <div class="custom-toolbar" >
+    
+      <ion-buttons slot="start">
+    <ion-button class="back-button-div flex items-center"   (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon"   ></ion-icon>
+    </ion-button>
+     </ion-buttons>  
+  <ion-title > <p class="m-0 text-center text-[16px]"> Committee Detail </p> </ion-title> 
+  </div>
+    
+   
+ </ion-toolbar>
+
+</ion-header>
+
+
+
+<ion-content [fullscreen]="true" class="app-bg ion-padding !pt-0"  >
+
+ <!-- <div class="flex items-center justify-between" >
+    <ion-button slot="start" shape="round" size="small" routerLink="/committee-participants" >
+       Participants 
+    </ion-button>
+
+    <ion-button slot="end"  shape="round" size="small"  routerLink="/drawing-committees" >
+      Drawing  
+    </ion-button>
+  </div>  -->
+
+                       <!-- naviagtion start  -->
+    <!-- Wrap with flex -->
+  <div class="flex gap-3 max-w-md mx-auto">
+
+    <!-- Participants button -->
+ <div (click)="goToParticipants()" fill="clear" class="h-[50px] flex justify-center no-ripple flex-1 h-auto rounded-xl p-2 normal-case text-left bg-[#F3E8FF]  " expand="block" fill="solid" size="small"   >
+      <div class="flex items-start gap-2">
+        <ion-icon slot="start" name="people-outline"
+                  class="text-[20px] " style="color:#8C48C5"></ion-icon>
+        <div>
+          <div class="font-medium text-[15px] leading-none">
+            Participants
+          </div>
+          <div class="mt-1 text-[13px]" style="color:#8C48C5">
+            {{committeeDetail?.addedCount}} of {{committeeDetail?.participants}} added
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawing button -->
+    
+<div (click)="goToDrawing()" fill="clear" class="h-[50px] flex justify-center no-ripple flex-1 h-auto rounded-xl p-2 normal-case text-left bg-[#DBEAFE]" expand="block" fill="solid" size="small"   >
+      <div class="flex items-start gap-2">
+        <ion-icon slot="start" name="shuffle-outline"
+                  class="text-[20px] text-sky-700"></ion-icon>
+        <div>
+          <div class="font-medium text-[15px] leading-none">
+            Drawing
+          </div>
+          <div class="mt-1 text-[13px] text-sky-700/80">
+            Next Draw: {{ committeeDetail?.nextDraw | date:'d MMM' }}
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+                   <!-- navigation end  -->
+
+ <ion-title class="!mt-1" > <p class="m-0 text-[16px]"> {{committeeDetail?.name}}  </p> </ion-title>
+
+  <ion-card class="flex items-center justify-between bg-[#DCFCE7] mt-1 ion-padding shadow-none rounded-xl" >
+   
+    <div class="flex flex-col line-height" >
+    <ion-label class="text-black text-[14px]" > Starting Date </ion-label>
+  <ion-text class="text-[12px] grey"  > {{committeeDetail?.start_date | date:'MMMM y'}} </ion-text>
+   </div>
+
+   <div>
+  <p class="m-0 text-black" >  <- - - - - - - - ->  </p>
+   </div>
+
+   <div class="flex flex-col line-height" >
+    <ion-label class="text-black text-[14px]" > Ending Date </ion-label>
+  <ion-text class="text-[12px] grey"  > {{committeeDetail?.end_date | date:'MMMM y'}} </ion-text>
+   </div>
+
+ </ion-card>
+  
+  <div class="flex items-center gap-[12px] mt-5" >
+    
+    <ion-card class="w-[48%] bg-[#F9FAFB] rounded-xl shadow-none p-[10px]"  >
+
+     <h6 class="m-0 text-center text-black whitespace-nowrap !text-[14px] !font-normal"  >Committee Details</h6> 
+
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+      <ion-icon name="people-outline" class="text-[18px] text-blue-600"></ion-icon>
+    </div>   
+    <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-start text-[12px]">Participants</p>
+      <p class="m-0 text-start text-[13px] text-black leading-none">
+        {{committeeDetail?.participants}}
+      </p>
+    </div>  
+  </div>
+  
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+      <ion-icon name="calendar-number-outline" class="text-[18px] " style="color: #8C48C5;"></ion-icon>
+    </div>
+      <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-start text-[12px]">Duration</p>
+      <p class="m-0 text-start text-[13px] text-black leading-none">
+        {{committeeDetail?.months_duration}} Months
+      </p>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+        <ion-icon name="cash-outline" class="text-[18px] text-emerald-700"></ion-icon>
+      </div>
+      <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-start text-[12px]">Status</p>
+      <p class="m-0 text-start text-[13px] text-black leading-none">
+        {{committeeDetail?.status}}
+      </p>
+    </div>  
+  </div>   
+
+    </ion-card> 
+    
+    <ion-card class="w-[48%] p-[10px] bg-[#F9FAFB] shadow-none rounded-xl"  >
+          <h6 class="m-0 text-center text-black !text-[14px] !font-normal" >Finance Details</h6> 
+
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+        <ion-icon name="cash-outline" class="text-[18px] text-emerald-700"></ion-icon>
+      </div>
+      <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-start text-[12px]">Total Amount</p>
+      <p class="m-0 text-start text-[13px] text-black leading-none">
+        {{committeeDetail?.total_amount }}
+      </p>
+    </div>  
+  </div>
+  
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+      <ion-icon name="wallet-outline" class="text-[18px]" style="color:#8C48C5"></ion-icon>
+    </div>
+    
+    <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-[12px]">Installment</p>
+      <p class=" text-start m-0 text-[13px] text-black leading-none [font-variant-numeric:tabular-nums]">
+        {{committeeDetail?.installment }}
+      </p>
+    </div>  
+  </div>
+
+  <div class="flex items-center gap-2 mt-2" >
+    <div class="w-9 h-9 grid place-items-center rounded-xl ">
+      <ion-icon name="log-out-outline" class="text-[18px] text-blue-600" ></ion-icon>
+    </div>
+
+    
+    <div class="flex flex-col w-22 sm:w-36 whitespace-nowrap">
+      <p class="m-0 text-[12px]">Next Installment</p>
+      <p class=" text-start m-0 text-[13px] text-black leading-none [font-variant-numeric:tabular-nums]">
+        {{committeeDetail?.next_installment }} (Next)
+      </p>
+    </div>  
+  </div>
+    </ion-card>
+  
+  </div>
+
+    <h6 class="text-start m-0 pt-5"  > Installments Timeline: </h6>
+
+<div class="timeline">
+  <div *ngFor="let installment of InstallmentTimeLine ; let i=index" class="rounded-xl">
+    <div class="step ml-2" [ngClass]="{'completed':installment.installment_status == 'Completed' , 'pending':installment.installment_status == 'In Process' , 'overdue':installment.installment_status == 'Upcoming'  }" (click)="openInstallmentDetail(installment , i)">
+      <div class="dot mt-6">
+        <div class=" relative">
+          <div *ngIf="i < InstallmentTimeLine.length - 1" class="absolute h-[60px] border top-[22px] left-[7px] text-gray-400"></div>
+        </div>
+      </div>
+      <div class="content">
+        <div class="flex items-center justify-between" >
+          <p class="text-black text-[14px] " > {{installment.installment_num}} Installment</p>
+        </div>
+        <div class="flex items-center justify-between" >
+          <p class="text-[12px] mb-[6px] opacity-60 " >  Due: {{installment.installment_duedate}} • Rs {{installment.installment_total_amount}} </p>
+           <p class="text-[12px] mb-[6px]" > {{installment.installment_date}} </p>
+        </div>
+    
+      <ion-badge  class="px-[10px] py-[6px] absolute top-0 right-0" [ngClass]="{'Completed':installment.installment_status == 'Completed' , 'Pending':installment.installment_status == 'In Process' , 'Upcoming':installment.installment_status == 'Upcoming'}"  > {{installment.installment_status}}</ion-badge>
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+
+<ion-modal class="installment" [isOpen]="detailOpen" (didDismiss)="detailOpen=false" [breakpoints]="[0, 1.0, 1]" [initialBreakpoint]="0.9" handle="true" >
+  <ng-template>
+    <ion-content class="ion-padding bg-white">
+      <div class="flex items-center justify-between" > 
+        <ion-title>
+          <p class="m-0 font-medium text-[18px] text-black">{{selectedInstallment?.installment_num}} Installment</p>
+        </ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="detailOpen=false"> <p class="m-0 text-gray-500 text-[15px] capitalize" >Close</p> </ion-button>
+        </ion-buttons> 
+      </div>
+      <ion-segment [(ngModel)]="tab" value="participants" class="mt-2" mode="ios"  >
+        <ion-segment-button value="participants" class="font-normal">Participants</ion-segment-button>
+        <ion-segment-button value="summary" class="font-normal">Summary</ion-segment-button>
+        <ion-segment-button value="proofs" class="font-normal">Proofs</ion-segment-button>
+      </ion-segment>
+
+      <!-- Participants -->
+      <ng-container *ngIf="tab==='participants'">
+        <ion-list class="!bg-transparent !py-0">
+          <div *ngIf="PaymentDetails?.length !== 0 ; else noPayment">
+          <ng-container *ngFor="let payment of PaymentDetails ; let i = index " >
+          <div  class="mt-3 w-full rounded-xl bg-[#F9FAFB] ring-1 ring-black/5 p-3 flex items-center gap-3 relative overflow-hidden">
+            <span [ngClass]="{'paid-span':payment.payment_status == 'Paid' , 'pending-span':payment.payment_status == 'Pending'  }" class="absolute left-0 top-0 h-full w-1"></span>
+            <div class="w-10 h-10">
+              <img [src]="payment.profile_pic" class="w-[100%] h-[100%] rounded-xl object-cover" />
+            </div>
+            <div class="flex-1 flex items-center gap-7">
+              <div class="flex flex-col w-[100px]">
+                <ion-text class="text-[14px]">{{payment.name}}</ion-text>
+                <div *ngIf="payment.payment_method == 'Easypaisa' || payment.payment_method == 'Bank' || payment.payment_method == 'Cash' " class="flex items-center mr-[12px]">
+                  <div *ngIf="payment.payment_method == 'Easypaisa'" class="h-[25px] w-[25px]">
+                    <img class="h-[100%] w-[100%] object-cover" src="assets/images/easypaisaImg.png" alt="">
+                  </div>
+                  <div *ngIf="payment.payment_method == 'Bank'" class="h-[25px] w-[25px]">
+                    <img class="h-[100%] w-[100%] object-cover" src="assets/images/bank2.jpeg" alt="">
+                  </div>
+                  <div *ngIf="payment.payment_method == 'Cash'" class="h-[18px] w-[18px] mr-1">
+                    <img class="h-[100%] w-[100%] object-cover" src="assets/images/installment.png" alt="">
+                  </div>
+                  <ion-text class="grey text-[12px]">{{payment.payment_method}}</ion-text>
+                </div>
+                <div *ngIf="payment.payment_method == ''" class="flex items-center mr-[12px]">
+                  <ion-text class="text-[12px] text-[#639ce1]">No payment yet</ion-text>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center gap-2 mr-[12px]">
+                  <ion-icon name="wallet-outline" class="text-xl" style="color: green;"></ion-icon>
+                  <ion-text class="grey text-[12px]">{{payment.amount}}</ion-text>
+                </div>
+                <div class="flex items-center gap-2">
+                  <ion-icon name="calendar-number-outline" class="text-xl" style="color: #155DFC;"></ion-icon>
+                  <ion-text *ngIf="payment.pay_date" class="grey text-[12px] mt-1"> {{payment.pay_date | date:'dd-MM-yyyy'}} </ion-text>
+                  <ion-text *ngIf="!payment.pay_date" class="text-[14px] mt-1 text-[#639ce1]">----</ion-text>
+                </div>
+              </div>
+            </div>
+            <div [ngClass]="{ 'paid-participant':payment.payment_status == 'Paid' , 'pending-participant':payment.payment_status == 'Pending'  }" class="absolute right-0 top-0 py-[6px] px-[10px]">
+              <p class="m-0 text-[12px]">{{payment.payment_status}}</p>
+            </div>
+            <div *ngIf="payment.payment_status == 'Pending' " class="absolute right-[9px] bottom-[-2px]  " (click)="$event.stopPropagation(); openMenu($event, payment)" >
+              <ion-icon name="ellipsis-vertical-outline"></ion-icon>
+            </div>
+          </div>
+          </ng-container>
+          </div>
+          <ng-template #noPayment>
+             <h6 class="m-0 text-center text-gray-600 !font-normal pt-5" > No Participants Payment Found</h6>
+          </ng-template>
+
+          
+        </ion-list>
+        <h6  class="m-0 pt-2 !text-[18px]">Installment Defaulters:</h6>
+        <ion-list class="!bg-[#FFFFFF]">
+          <div *ngFor="let defaulter of DefaultersList ; let i = index" class="w-full rounded-xl bg-[#F9FAFB] ring-1 ring-black/5 p-3 flex items-center gap-3 relative overflow-hidden">
+            <span class="absolute left-0 top-0 h-full w-1 bg-[#904FC7]"></span>
+            <div class="w-10 h-10">
+              <img [src]="defaulter.profile_pic" class="w-[100%] h-[100%] rounded-xl object-cover" />
+            </div>
+            <div class="flex-1 flex items-center gap-7">
+              <div class="flex flex-col">
+                <ion-text class="text-[14px]">{{defaulter.name}}</ion-text>
+                <div class="flex mr-[12px]">
+                  <ion-text class="text-[12px] text-[#904FC7]"><b class="grey">Overdue: </b>{{defaulter.overdue}}</ion-text>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center gap-2 mr-[12px]">
+                  <ion-icon name="wallet-outline" class="text-xl" style="color: green;"></ion-icon>
+                  <ion-text class="grey text-[12px]">{{defaulter.amount}}</ion-text>
+                </div>
+                <div class="flex items-center gap-2">
+                  <ion-icon name="calendar-number-outline" class="text-xl" style="color: #155DFC;"></ion-icon>
+                  <ion-text *ngIf="defaulter.pay_date == ''" class="text-[12px] mt-1 text-[#155DFC]">----</ion-text>
+                </div>
+              </div>
+            </div>
+            <div class="absolute right-0 top-0 py-[3px] px-[10px] bg-[#F3E8FF] text-[#904FC7] rounded-tl-[0px] rounded-tr-[14px] rounded-br-[0px] rounded-bl-[14px]">
+              <ion-text class="text-[12px]">{{defaulter.payment_status}}</ion-text>
+            </div>
+          </div>
+
+          <div *ngIf="DefaultersList?.length == 0 " class="text-center ">
+    <div class="w-20 h-20 bg-[#F9FAFB] rounded-full flex items-center justify-center mx-auto mb-4">
+      <ion-icon name="people-outline" class="text-gray-400 text-3xl"></ion-icon>
+    </div>
+    <h5 class="text-gray-600 !font-normal mb-2">No Committee Defaulter Found</h5>
+  </div>
+        </ion-list>
+      </ng-container>
+
+      <!-- Summary -->
+      <ng-container *ngIf="tab==='summary'">
+        <ion-list lines="none" class="!bg-[#FFFFFF]">
+          <ion-item>
+            <ion-text class="text-[14px] font-medium ">Paid By</ion-text>
+            <ion-text class="text-[13px] grey" slot="end">{{selectedInstallmentSummary?.paidBy}}</ion-text>
+          </ion-item>
+          <ion-item>
+            <ion-progress-bar class="custom-progressbar" style="height: 8px; width: 100%;" [value]="selectedInstallmentSummary?.progress"></ion-progress-bar>
+          </ion-item>
+          <ion-item>
+            <ion-text class="text-[14px] font-medium">Payments Received By</ion-text>
+            <ion-text class="text-[13px] grey" slot="end">{{selectedInstallmentSummary?.paymentsReceivedBy}}</ion-text>
+          </ion-item>
+          <ion-item>
+            <ion-text class="text-[14px] font-medium">Collected</ion-text>
+            <ion-text class="text-[13px] grey" slot="end">{{selectedInstallmentSummary?.collected}}</ion-text>
+          </ion-item>
+          <ion-item>
+            <ion-text class="text-[14px] font-medium">Pending</ion-text>
+            <ion-text class="text-[13px] grey" slot="end">{{selectedInstallmentSummary?.pending}}</ion-text>
+          </ion-item>
+          <ion-item >
+            <ion-text class="text-[14px] font-medium">Winner</ion-text>
+            <ion-text class="text-[13px] grey" slot="end"> {{ (selectedInstallmentIndex !== null && getWinnerByIndex(selectedInstallmentIndex)) 
+      ? getWinnerByIndex(selectedInstallmentIndex)?.name  
+      : '—' }} </ion-text>
+          </ion-item>
+
+           <ion-item>
+            <ion-text class="text-[14px] font-medium">Turns Generating Method</ion-text>
+            <ion-text class="text-[13px] grey" slot="end"> {{committeeTurnsMethodValue}} </ion-text>
+          </ion-item>
+        </ion-list>
+      </ng-container>
+
+      <!-- Proofs -->
+      <ng-container *ngIf="tab==='proofs'">
+        <div class="pad">
+          <p class="text-center black m-0 pt-6">Winner Proof:</p>
+          <div *ngIf="selectedInstallment?.winner_proof" class=" h-[350px] flex justify-center mt-2 border border-gray-300 rounded-xl">
+            <img [src]="selectedInstallment?.winner_proof" class=" object-cover rounded-xl" />
+          </div>
+          <div  *ngIf="!selectedInstallment?.winner_proof && !Attachment "  class="proof mt-1 h-[250px] flex items-center flex-col gap-2 justify-center " style="background: white;border-radius: 15px; border: 2px dashed #8080803b" >
+          
+
+            <div  (click)="takePhoto('winner')" style="height: 80px; width: 80px;" class="h-[80px] w-[80px]" > 
+      <!-- <ion-icon name="image-outline"  class="proof-image" ></ion-icon> -->
+       <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-[100%] w-[100%] object-cover text-[#a9a9a994] lucide lucide-image-up-icon lucide-image-up"><path d="M10.3 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10l-3.1-3.1a2 2 0 0 0-2.814.014L6 21"/><path d="m14 19.5 3-3 3 3"/><path d="M17 22v-5.5"/><circle cx="9" cy="9" r="2"/></svg>
+        </div>  
+        <div class="flex flex-col items-center" >
+      <ion-label class="text-[16px] m-0 font-normal !text-black" > Click on image icon to upload photo. </ion-label> 
+         <ion-text class="text-[13px] grey" > Supports JPG , JPEG AND PNG. </ion-text> 
+      </div>  
+
+     </div>
+
+     <div *ngIf="Attachment" class="h-[350px] flex justify-center mt-2 border border-gray-300 rounded-xl" >
+       <img  [src]="Attachment" class="object-cover rounded-xl" />
+     </div>
+
+
+     <div class="mt-3" *ngIf="!selectedInstallment?.winner_proof" >
+       <ion-button shape="block" style="--padding-top:15px; --padding-bottom:15px" > <p class="m-0 text-black capitalize font-normal" (click)="uploadPicture()"  > Upload Picture </p>  </ion-button>   
+     </div>
+        </div>
+      </ng-container>
+    </ion-content>
+  </ng-template>
+</ion-modal>
+
+<!-- first installment card end  -->
+  
+ 
+
+  <div class="text-center " >
+    <h5 class="!font-normal" >What do you want to do? </h5>
+  </div>
+
+  <ion-card class="py-[10px] px-[14px] shadow-none bg-[#F9FAFB]" id="open-modal"  >
+    <div class=" flex items-center gap-2">
+        
+      <div class="h-[35px] w-[35px] bg-[#DDEAFA] flex items-center justify-center" style=" border-radius: 10px;" >
+          <ion-icon aria-hidden="true" name="people-outline" class="text-[18px]" slot="start" style="color: #155DFC;"  ></ion-icon>
+       </div>
+       
+       <div class="flex flex-col pl-[5px]" >
+        <ion-text color="dark" > <p class="m-0 text-black" >Add Member</p> </ion-text>
+          <ion-text  > <p class="m-0 text-[12px]" >Add a new member into your Committee</p> </ion-text>
+      </div>
+       
+        <div  (click)="setOpen(true)"   >
+      <ion-icon name="chevron-forward-outline" class="text-[20px] "  ></ion-icon>
+        </div>
+      
+    </div>
+  
+   
+
+  </ion-card>
+
+  <!-- <ion-card class="mt-2 py-[10px] px-[14px] shadow-none bg-[#F9FAFB]" id="open-modal"  >
+    <div class=" flex items-center gap-2">
+        
+      <div class="h-[35px] w-[35px] bg-[#DCFCE7] flex items-center justify-center" style=" border-radius: 10px;" >
+          <ion-icon aria-hidden="true" name="cash-outline" class="text-[18px]" slot="start" style="color: green;"  ></ion-icon>
+       </div>
+       
+       <div class="flex flex-col pl-[5px]" >
+        <ion-text color="dark" > <p class="m-0 text-black" >Payment</p> </ion-text>
+          <ion-text  > <p class="m-0 text-[12px]" >All payment details of your Committee</p> </ion-text>
+      </div>
+       
+        <div  routerLink="/tabs/payment" class="ml-[10px]"   >
+      <ion-icon name="chevron-forward-outline" class="text-[20px] "  ></ion-icon>
+        </div>
+      
+    </div>
+  
+ </ion-card> -->
+
+ <ion-modal #AddMemberModal [isOpen]="isModalOpen" class="addMember" [breakpoints]="[0, 1.0, 1]" [initialBreakpoint]="1.0" handle="true">
+    <ng-template>
+      
+      <ion-content class="ion-padding bg-white "  >
+       <div class="flex items-center justify-between " >
+        <ion-title> <p class="m-0 text-[18px] text-black font-medium" > Add Participant </p> </ion-title>
+          <ion-buttons slot="end">
+            <ion-button (click)="setOpen(false)"> <p class="m-0 text-gray-500 capitalize text-[15px] " >Close</p> </ion-button>
+          </ion-buttons> 
+        </div> 
+
+        <ion-list class="!bg-[#FFFFFF]" >
+
+            <ion-label class="text-[15px]" >Member Name</ion-label>
+            <ion-input [(ngModel)]="newMember.name" type="text" placeholder="Jhon Doe" required>
+              <ion-icon name="text" slot="start" aria-hidden="true"></ion-icon>
+            </ion-input>
+
+            <ion-label class="text-[15px]" >Email</ion-label>
+            <ion-input [(ngModel)]="newMember.email" type="email" placeholder="example@gmail.com">
+              <ion-icon name="mail" slot="start" aria-hidden="true"></ion-icon>
+            </ion-input>
+
+            <ion-label class="text-[15px]" >Phone</ion-label>
+            <ion-input [(ngModel)]="newMember.phone" type="number" inputmode="numeric" placeholder="Phone">
+              <ion-icon name="call" slot="start" aria-hidden="true"></ion-icon>
+            </ion-input>
+           
+            
+            <ion-label class="text-[15px]" >Upload Picture</ion-label>
+            <div *ngIf="!newMember?.profile_pic" class="flex items-center justify-center" (click)="takePhoto('member')" > 
+
+            <div  class="size-[100px] rounded-xl bg-[#F9FAFB] flex items-center justify-center" >
+               <ion-icon name="camera" class="text-[35px]"></ion-icon>
+            </div>
+            </div>
+
+            <div *ngIf="newMember?.profile_pic" class="flex items-center justify-center" >
+            <div  class="size-[100px] rounded-xl bg-[#F9FAFB]"  > 
+            <img [src]="newMember?.profile_pic" class="object-cover rounded-xl size-[100%]" alt="">
+            </div>
+             </div>
+
+          <ion-button  expand="block"  mode="ios" class="mt-5 add" (click)="addMember()"  >
+              <p class="m-0 capitalize text-black font-normal" >Add Member</p>
+            </ion-button>
+          </ion-list>
+      </ion-content>
+    </ng-template>
+  </ion-modal>
+
+
+   <ion-modal class="payCommittee" [isOpen]="showModal" (didDismiss)="showModal = false" [breakpoints]="[0, 1.0, 1]" [initialBreakpoint]="0.9" handle="true">
+  <ng-template>
+    
+    
+
+    <ion-content class="ion-padding bg-white">
+      <div class="flex items-center justify-between pb-2" >
+      <ion-title> <p class="m-0 text-[18px] font-medium" >Pay Committee</p> </ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="showModal=false"> <p class="m-0 capitalize text-[15px] text-gray-500" >Close</p> </ion-button>
+        </ion-buttons>
+      </div>
+
+       
+   <ion-datetime [min]="today" [max]="today"  class="custom-datetime h-[300px]" presentation="date" [(ngModel)]="selectedPayment.pay_date" (ionChange)="onDateChange($event)" [value]="paymentDate" ></ion-datetime>  
+    
+
+      <div class="flex gap-[6px] mt-1 justify-end" *ngIf="selectedPayment?.pay_date" >
+      <ion-icon class="text-[18px] text-black"  name="calendar-number-outline" ></ion-icon>
+      <p class="m-0 pb-2 text-[14px] text-black">{{ selectedPayment.pay_date | date:'d MMM y' }}</p>
+      </div> 
+      
+      <div class="flex items-center justify-center" >
+       <ion-avatar class="h-[80px] w-[80px] " style="border: 1px solid black;" >
+          <img src="assets/images/pay.png" alt="">
+       </ion-avatar>
+       </div>
+
+       <p class=" text-center pt-4 text-[16px]" >Do you want to pay this month committee?</p>
+       <div class="flex items-center gap-2 justify-center pb-[10px] "  >    
+       <p class="m-0 text-[14px]" >Monthly Amount:</p>
+       <p class="m-0 text-gray-500 text-[14px]" > Rs {{committeeInstallment}} </p>
+       </div>
+
+       <ion-item lines="none" class=" !mt-0 turns-item"  >   
+       <ion-label> Pay Method </ion-label>
+    <ion-select
+    [(ngModel)]="selectedPayment.payment_method"
+    interface="popover"
+    [interfaceOptions]="CommitteePopoverOpts"
+    placeholder="Select Payment Method ">
+    <ion-select-option [value]="'Cash'"  >Cash</ion-select-option>
+    <ion-select-option [value]="'Easypaisa'" >Easypaisa</ion-select-option>
+    <ion-select-option [value]="'Bank'" >Bank</ion-select-option>
+  </ion-select>
+    </ion-item>
+
+    <div class="flex items-center justify-center gap-[15px] mt-3" >
+        <ion-button class="w-[100px]" style="--background:#FEE2E2;" (click)="showModal=false" >
+         <p class="m-0 text-black capitalize font-normal">Cancel</p>
+        </ion-button>
+        <ion-button class="w-[100px]" (click)="paymentDone()" >
+         <p class="m-0 text-black capitalize font-normal"  > Pay Now </p>
+        </ion-button>
+     </div>
+        
+    </ion-content>
+  </ng-template>
+</ion-modal>
+
+
+<ion-popover
+  [isOpen]="!!menuEvent"
+  [event]="menuEvent"
+  reference="event"
+  side="end"
+  alignment="end"
+  [showBackdrop]="true"
+  [backdropDismiss]="true"
+  [dismissOnSelect]="true"
+  (didDismiss)="closeMenu()"
+  style="
+    --min-width: 10rem;
+    --max-width: 10rem;
+    --background: #fff;
+    --border-radius: 14px;
+    --box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  "
+>
+  <ng-template>
+    <div class="py-1">
+      <div
+        class="w-full flex items-center gap-2 px-3 py-2 rounded-lg "
+       (click)="payNow(selectedPayment)" 
+      >
+        <ion-icon name="card-outline" class="text-[18px] text-green-700"></ion-icon>
+        <span class="text-sm text-black">Pay Now</span>
+      </div>
+
+      
+    </div>
+  </ng-template>
+</ion-popover>
+
+</ion-content>
+
+<!-- <ion-footer class="ion-padding " style=" border-radius: 30px 30px 0px 0px ; background:white;" >
+   <ion-button expand="block"  shape="round" class="startNow" (click)="startNow()" >
+      <p class="m-0 text-black capitalize font-normal" > Start Now </p>
+   </ion-button>
+ </ion-footer> -->
+

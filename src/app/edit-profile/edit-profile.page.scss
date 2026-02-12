@@ -1,0 +1,66 @@
+.profile-image-div
+{
+    border: 1px solid grey;
+    height: 150px;
+    width: 150px;
+}
+.profile-image
+{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.camera-icon
+{
+    font-size: 30px;
+}
+
+.camera-icon-div{
+    position: absolute;
+    left: 62%;
+    top: 25%;
+    height: 50px;
+    width: 50px;
+    background-color: #E5E7E6
+}
+
+ion-input{
+    background: #F9FAFB;
+    font-size: 14px;
+    border-radius: 12px;
+    padding: 0px 16px !important;
+}
+
+// .fields{
+//     width: 100%;
+//     padding: 5px 10px !important;
+
+//     border-radius: 10px;
+//     border: 1px solid #F6F8F7;
+//     margin-top: 5px;
+//     margin-bottom: 20px;
+//    box-shadow: 1px 1px 4px  silver;
+// }
+.fields:focus{
+    outline:none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

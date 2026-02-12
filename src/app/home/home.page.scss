@@ -1,0 +1,154 @@
+.header-ios ion-toolbar:last-of-type {
+    --border-width: 0 0 0px 0 !important;
+}
+
+ion-content{
+ --padding-top:20px
+}
+
+.app-bg{
+    // --background: #F6F8FA;
+}
+
+.profile-div
+{
+  background: white;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.person{
+  font-size: 25px; 
+}
+.m-0{
+  margin: 0 !important;
+}
+.notifications-div{
+  
+  background: #DCFCE7;
+  height: 40px;
+  width: 40px;
+  // box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+
+.edit-icon , .trash-icon{
+   font-size: 20px;
+}
+
+.notification{
+  font-size: 25px; 
+}
+
+.create-committee
+{
+  --border-radius:12px;
+  --background:#F3E8FF;
+  --box-shadow:none;
+  --padding-top:15px;
+  --padding-bottom:15px;
+}
+.committee-invites
+{
+  --border-radius:12px;
+  --box-shadow:none;
+  --padding-top:15px;
+  --padding-bottom:15px;
+  --background:#DBEAFE;
+}
+
+.active
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DCFCE7; color: green; border-radius: 0px 14px;
+}
+.inactive 
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DDEAFA; color: #155DFC; border-radius: 0px 14px;
+}
+.finished
+{
+    position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #F3E8FF; color: #7239EB; border-radius: 0px 14px; 
+}
+.green-bg{
+  --background:#3CB77E ;
+}
+.white{
+  color: white;
+}
+
+ion-item{
+  display: flex ;
+  align-items: center ;
+  justify-content: space-between ;
+}
+.blue{
+    color: #00BCFF;
+}
+.total-committees
+{
+  --background:#DBEAFE ; --padding-top:5px ; --padding-bottom:5px
+}
+.active-commitees
+{
+   --background:#F3E8FF ;  --padding-top:5px ; --padding-bottom:5px
+}
+.light-green-bg
+{
+  --background:#DCFCE7;
+}
+.sky-blue-bg{
+  --background:#DBEAFE;
+}
+
+/////////////////////////////////////////////////////////////////////////////
+
+.committee-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.committee-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.committee-card:active {
+  transform: translateY(0);
+}
+
+.committee-card ion-icon {
+  transition: all 0.2s ease;
+}
+
+.committee-card:hover ion-icon {
+  transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,55 @@
+<ion-header >
+  <ion-toolbar class="app-bg px-3  "    >
+
+  <ion-buttons>
+    <ion-button  class="back-button-div flex items-center " routerLink="/auth/signup" >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+
+  </ion-toolbar>
+</ion-header>
+
+
+
+
+<ion-content [fullscreen]="true" class="app-bg px-3" >
+
+ <h2 class="m-0 flex items-center justify-center"  > <b>Log In</b> </h2> 
+
+ <p class="text-center px-7" style="color: darkgrey; " >
+Enter your email and password to securely access your account and manage your services.
+ </p>
+
+ <ion-list class="flex flex-col gap-4 !bg-[#FFFFFF]" >
+
+  <ion-input   type="email" placeholder="Email Address">
+    <ion-icon slot="start" name="mail" aria-hidden="true"></ion-icon>
+  </ion-input>
+
+  
+
+  <ion-input   type="password" placeholder="Password">
+    <ion-icon slot="start" name="lock-closed" aria-hidden="true"></ion-icon>
+     <ion-input-password-toggle slot="end" color="dark" ></ion-input-password-toggle>
+  </ion-input>
+
+
+  <span class="!inline  text-end" >
+    <a routerLink="/auth/forgot-password"  class="!text-black" > Forgot Password </a> 
+  </span>
+
+   <ion-button class="create-account" expand="block" (click)="Login()" >
+     <p class="m-0 capitalize text-black font-normal" >Login</p>
+  </ion-button>
+
+ </ion-list>
+
+ <p class="darkgrey text-center" >Don't have an account? <span style="color: #3CB77E;"  > <b> Sign Up here </b> </span>  </p> 
+
+
+  
+
+
+
+</ion-content>

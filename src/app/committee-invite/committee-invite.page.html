@@ -1,0 +1,189 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="app-bg px-3 " >
+   <div class="custom-toolbar" >
+   
+   <ion-buttons slot="start" >
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+  </ion-buttons>
+  <ion-title  > <p class="m-0 text-center text-[16px]" >Committee Invites</p> </ion-title> 
+</div>
+   
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="app-bg ion-padding">
+  
+ <!-- <ion-card *ngFor="let committee of CommitteeList ; let i = index" class=" mt-5 pt-2 pb-2 px-3" style=" background: white;
+    border-radius: 14px; " (click)="goToCommitteeDetail(committee.id)"  >
+ 
+  
+
+<div class="flex items-center  justify-between">
+    
+      <div class="flex items-center gap-3">
+        <div class="flex items-center justify-center" style="height: 25px ; width: 25px; border-radius: 10px; border: 1px solid black; background: #F7B500; ">
+           <ion-icon name="briefcase-outline" color="dark" style="font-size: 17px;" ></ion-icon>
+        </div>
+        <div>
+          <p class="black" > <b> {{committee.name}} </b>  </p> 
+        </div>
+      </div>
+
+      <div *ngIf="committee.status == 'Active' " (click)=" $event.stopPropagation(); $event.preventDefault() "  style=" right: 0;
+    top: 0;
+    position: absolute;
+    padding: 7px 10px;
+    border-radius: 0px 14px;
+    background-color: #DCFCE7;
+    color: green; " >
+         <p class="m-0 text-[12px]">{{committee.status}}</p>
+      </div>
+
+      <div *ngIf="committee.status == 'Inactive' " (click)=" $event.stopPropagation(); $event.preventDefault()  " style="right: 0; top: 0; position: absolute; padding: 7px 10px; border-radius:0px 14px; background-color: #FEE2E2; color:#A62F2F; " >
+         <p class="m-0 text-[12px]"  >{{committee.status}}</p>
+   </div>
+
+      <div *ngIf="committee.status == 'Finished' " (click)=" $event.stopPropagation(); $event.preventDefault() " style="right: 0; top: 0; position: absolute; padding: 7px 10px; border-radius:0px 14px; background-color: #cfc3ed; color: #7239EB; "  >
+         <p  class="m-0 text-[12px] " >{{committee.status}}</p>
+      </div>
+
+</div>
+     
+  
+<div class="flex items-center justify-between" > 
+  
+  <div class="flex items-center flex-col gap-1 justify-between mt-1" >
+      <div class="flex items-center gap-1" >
+  
+       <ion-icon name="cash-outline" class="text-xl " style="color: darkgreen;"  ></ion-icon>
+      <p class=" m-0 text-[12px]"  > {{committee.total_amount}}  </p>
+       </div>
+
+        <div class=" flex  items-center gap-1" >
+           <ion-icon name="calendar-clear-outline" class="text-xl" style="color:#f59e0b" ></ion-icon>
+           <ion-text class="text-[11px] mt-1" > {{committee.months_duration}} Months </ion-text>
+        </div>
+       
+      </div> 
+
+         
+
+      <div class="flex items-center flex-col gap-2 justify-between mt-2">
+ 
+       <div class="flex items-center gap-1"  >
+       <ion-icon name="wallet-outline" class="text-xl " color="success"  ></ion-icon>
+       <p class="m-0 text-[12px]"> {{committee.monthly_amount}} /month </p>
+       </div>       
+
+         <div class=" flex  items-center gap-1">
+         <ion-icon name="people-outline" class="text-xl blue" ></ion-icon>
+         <ion-text class="text-[11px]" > {{committee.participants}} Participants </ion-text>
+         </div>
+
+         
+         
+      </div>
+  
+  <div class="flex flex-col items-center gap-2" > 
+   
+   <div class="flex items-center gap-2 " style="position: absolute; right: 7px; bottom: 45px;" >
+   <ion-icon   class="edit-icon text-[20px]" style="color: #155DFC;"  name="create-outline"></ion-icon>
+   <ion-icon color="danger text-[20px]"  class="trash-icon" name="trash-outline"></ion-icon>
+   </div>
+  </div>
+
+</div>
+  
+  <div class="flex items-center justify-between mt-2" >
+  <ion-button slot="start" shape="round" size="small" >
+     <p class="m-0" > Accept </p>
+  </ion-button>
+  <ion-button slot="end" shape="round" size="small" color="danger" >
+     <p class="m-0" > Reject </p>
+  </ion-button>
+  </div>
+  
+   </ion-card> -->
+
+   <ion-card *ngFor="let committee of CommitteeList ; let i = index" class=" rounded-xl shadow-none overflow-hidden border-0 committee-card" (click)="goToCommitteeDetail(committee.id)"  >
+ 
+  <!-- first portion   -->
+
+     <div class="relative bg-gradient-to-br from-slate-50 to-gray-100 border-b border-gray-200/50 px-4 py-4">
+        <!-- Status badge - using your original status logic -->
+        <div class="absolute top-3 right-3">
+          <div [ngClass]="{ 'active': committee.status == 'Active' , 'inactive': committee.status == 'Inactive' , 'finished': committee.status == 'Finished'  }" 
+               class="px-3 py-1 rounded-full backdrop-blur-sm"
+               (click)="$event.stopPropagation(); $event.preventDefault();">
+            <p class="m-0 text-[12px] font-medium">{{committee.status}}</p>
+          </div>
+        </div>
+        
+        <!-- Committee name -->
+        <div class="flex items-start justify-between pr-16">
+          <div>
+            <p class="m-0 text-black !text-[16px] !font-normal mb-1 leading-tight">
+              {{committee.name}}
+            </p>
+            <p class="text-gray-600 text-[14px] text-sm opacity-90">
+              Money Committee
+            </p>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Main content area with your color scheme -->
+      <div class="bg-[#F9FAFB] px-4 py-4">
+        <!-- Stats row -->
+        <div class="flex items-center justify-between">
+          
+          <!-- Monthly Amount - using your emerald colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#DCFCE7] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="wallet-outline" class="text-emerald-700 text-[18px]"></ion-icon>
+            </div>
+            <p class="text-black text-[13px] [font-variant-numeric:tabular-nums]">
+              {{ committee.monthly_amount }} / M
+            </p>
+          </div>
+          
+          <!-- Duration - using your purple colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#F3E8FF] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="calendar-number-outline" class="text-[18px]" style="color: #9A5ECC;"></ion-icon>
+            </div>
+            <p class="text-black text-[13px] ">
+              {{committee.months_duration}} Months
+            </p>
+          </div>
+          
+          <!-- Participants - using your blue colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#DDEAFA] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="people-outline" class="text-blue-600 text-[18px]"></ion-icon>
+            </div>
+            <p class="text-black text-[13px]">
+              {{committee.participants}}
+            </p>
+          </div>
+          
+        </div>
+        
+        <div *ngIf="userRole !== 'admin' " class="flex items-center  justify-between mt-2" >
+  <ion-button slot="start"  size="small" style="--padding-top:10px ; --padding-bottom:10px" (click)="$event.stopPropagation() ; $event.preventDefault() " >
+     <p class="m-0 text-black capitalize font-normal" > Accept </p>
+  </ion-button>
+  <ion-button slot="end"  size="small" class="reject" style="--padding-top:10px ; --padding-bottom:10px" (click)="$event.stopPropagation() ; $event.preventDefault()" >
+     <p class="m-0 text-black capitalize font-normal" > Reject </p>
+  </ion-button>
+  </div>
+      </div>
+
+
+
+   </ion-card>
+
+</ion-content>

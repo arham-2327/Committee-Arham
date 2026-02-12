@@ -1,0 +1,2304 @@
+{
+  "auth/login": {
+    "success": true,
+    "token": "mock-jwt-token",
+    "user": {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "admin",
+      "phone": 92123456567,
+      "profile_pic":"assets/images/profile.png"
+    }
+  },
+  "auth/signup": {
+    "success": true,
+    "user": {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "role": "user",
+       "phone": 92123456562,
+       "profile_pic":"assets/images/profile.png"
+    }
+  },
+  "auth/forgot-password": {
+    "success": true,
+    "message": "Password reset link sent to email."
+  },
+  "committee-participants": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "+1234567890",
+      "status": "added"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "phone": "+0987654321",
+      "status": "added"
+    }
+  ],
+
+  "profile": {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1234567890",
+    "role": "admin"
+  },
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Welcome!",
+      "message": "Your account has been created.",
+      "date": "2025-09-19"
+    }
+  ],
+  "committee-list": [
+    {
+      "id": 1,
+      "name": "Friend's Committee",
+      "description": "Money Committee",
+      "status": "Active",
+      "monthly_amount": "10,000",
+      "months_duration": "10",
+      "participants": 10,
+      "start_date": "July 2025",
+      "end_date": "April 2026",
+      "addedCount": 10,
+      "totalCount": 10,
+      "nextDraw": "2025-10-1",
+      "total_amount": "1,00,000",
+      "installment": "10,000",
+      "next_installment": "10,000",
+      "participants_list": [
+        {
+          "id": 1,
+          "name": "Arham Waseem",
+          "email": "arham@example.com",
+          "phone": "+923001234567",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Ali Hamza",
+          "email": "ali@example.com",
+          "phone": "+923001234568",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+        },
+        {
+          "id": 3,
+          "name": "M. Bilal",
+          "email": "bilal@example.com",
+          "phone": "+923001234569",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+        },
+        {
+          "id": 4,
+          "name": "Ali Ahmed",
+          "email": "ali.ahmed@example.com",
+          "phone": "+923001234570",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+        },
+        {
+          "id": 5,
+          "name": "M.Kashif",
+          "email": "kashif@example.com",
+          "phone": "+923001234571",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+        },
+        {
+          "id": 6,
+          "name": "Sara Khan",
+          "email": "sara@example.com",
+          "phone": "+923001234572",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+        },
+        {
+          "id": 7,
+          "name": "Usman Ali",
+          "email": "usman@example.com",
+          "phone": "+923001234573",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+        },
+        {
+          "id": 8,
+          "name": "Ayesha Noor",
+          "email": "ayesha@example.com",
+          "phone": "+923001234574",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+        },
+        {
+          "id": 9,
+          "name": "Imran Raza",
+          "email": "imran@example.com",
+          "phone": "+923001234575",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+        },
+        {
+          "id": 10,
+          "name": "Nida Fatima",
+          "email": "nida@example.com",
+          "phone": "+923001234576",
+          "status": "Added",
+          "profile_pic": "https://randomuser.me/api/portraits/women/34.jpg"
+        }
+      ],
+      "participants_turns": [
+            { "name": "Arham Waseem", "email": "arham@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg" },
+            { "name": "Ali Hamza", "email": "ali@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg" },
+            { "name": "M. Bilal", "email": "bilal@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg" },
+            { "name": "Ali Ahmed", "email": "ali.ahmed@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg" },
+            { "name": "M.Kashif", "email": "kashif@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg" },
+            { "name": "Sara Khan", "email": "sara@example.com", "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg" },
+            { "name": "Usman Ali", "email": "usman@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg" },
+            { "name": "Ayesha Noor", "email": "ayesha@example.com", "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg" },
+            { "name": "Imran Raza", "email": "imran@example.com", "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg" },
+            { "name": "Nida Fatima", "email": "nida@example.com", "profile_pic": "https://randomuser.me/api/portraits/women/34.jpg" }
+          ],
+          "turns_method":"",
+      "installment_timeline": [
+        {
+          "installment_num": "1st",
+          "installment_date": "July 2025",
+          "installment_duedate": "10 Jul 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Completed",
+          "winner_proof": "assets/images/money_receipt_arham.png",
+          "summary": {
+            "paidBy": "9/10",
+            "progress": 0.9,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 90,000",
+            "pending": "Rs 10,000"
+          },
+          "installment_payments": [
+            {
+              "name": "Arham Waseem",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "10,000",
+              "pay_date": "11 Jul 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "10,000",
+              "pay_date": "",
+              "payment_method": "",
+              "payment_status": "Pending",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Imran Raza",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "10,000",
+              "pay_date": "10 Jul 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/34.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "2nd",
+          "installment_date": "August 2025",
+          "installment_duedate": "10 Aug 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Completed",
+           "winner_proof": "assets/images/money_receipt_ali.png",
+          "summary": {
+            "paidBy": "10/10",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 1,00,000",
+            "pending": "Rs 0"
+          },
+          "installment_payments": [
+            {
+              "name": "Arham Waseem",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "10,000",
+              "pay_date": "11 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Imran Raza",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "10,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/34.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "3rd",
+          "installment_date": "September 2025",
+          "installment_duedate": "10 Sep 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Completed",
+              "winner_proof": "assets/images/money_receipt_bilal.png",
+          "summary": {
+            "paidBy": "9/10",
+            "progress": 0.9,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 90,000",
+            "pending": "Rs 10,000"
+          },
+          "installment_payments": [
+            {
+              "name": "Arham Waseem",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "10,000",
+              "pay_date": "11 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Imran Raza",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "10,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/34.jpg"
+            }
+          ],
+          "defaulters_list": [
+            {
+              "name": "Ayesha Noor",
+              "amount": "10,000",
+              "due_date": "10 Sep 2025",
+              "pay_date": "",
+              "overdue": "5 days",
+              "payment_status": "Defaulter",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            }
+          ]
+        },
+        {
+          "installment_num": "4th",
+          "installment_date": "October 2025",
+          "installment_duedate": "10 Oct 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+            
+          }
+        },
+        {
+          "installment_num": "5th",
+          "installment_date": "November 2025",
+          "installment_duedate": "10 Nov 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+            
+          }
+        },
+        {
+          "installment_num": "6th",
+          "installment_date": "December 2025",
+          "installment_duedate": "10 Dec 2025",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+            
+          }
+        },
+        {
+          "installment_num": "7th",
+          "installment_date": "January 2026",
+          "installment_duedate": "10 Jan 2026",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+
+          }
+        },
+        {
+          "installment_num": "8th",
+          "installment_date": "February 2026",
+          "installment_duedate": "10 Feb 2026",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+           
+          }
+        },
+        {
+          "installment_num": "9th",
+          "installment_date": "March 2026",
+          "installment_duedate": "10 Mar 2026",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+           
+          }
+        },
+        {
+          "installment_num": "10th",
+          "installment_date": "April 2026",
+          "installment_duedate": "10 Apr 2026",
+          "installment_total_amount": "1,00,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 1,00,000"
+           
+          }
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "name": "Event Committee",
+      "description": "Money Committee",
+      "status": "Inactive",
+      "monthly_amount": "5,000",
+      "months_duration": "8",
+      "start_date": "August 2025",
+      "end_date": "March 2026",
+      "addedCount": 10,
+      "totalCount": 10,
+      "nextDraw": "2025-09-01",
+      "total_amount": "50,000",
+      "installment": "5,000",
+      "next_installment": "5,000",
+      "participants_list": [
+        {
+          "id": 1,
+          "name": "Sara Khan",
+          "email": "sara@example.com",
+          "phone": "+923001234572",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Usman Ali",
+          "email": "usman@example.com",
+          "phone": "+923001234573",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+        },
+        {
+          "id": 3,
+          "name": "Ayesha Noor",
+          "email": "ayesha@example.com",
+          "phone": "+923001234574",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+        },
+        {
+          "id": 4,
+          "name": "Ali Hamza",
+          "email": "ali.hamza@example.com",
+          "phone": "+923001234581",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+        },
+        {
+          "id": 5,
+          "name": "M. Bilal",
+          "email": "bilal@example.com",
+          "phone": "+923001234582",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+        },
+        {
+          "id": 6,
+          "name": "Ali Ahmed",
+          "email": "ali.ahmed@example.com",
+          "phone": "+923001234583",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+        },
+        {
+          "id": 7,
+          "name": "M.Kashif",
+          "email": "kashif@example.com",
+          "phone": "+923001234571",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+        },
+        {
+          "id": 8,
+          "name": "Ali Usman",
+          "email": "ali.usman@example.com",
+          "phone": "+923001234585",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+        },
+        {
+          "id": 9,
+          "name": "Naveed Akram",
+          "email": "naveed@example.com",
+          "phone": "+923001234586",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+        },
+        {
+          "id": 10,
+          "name": "Imran Raza",
+          "email": "imran@example.com",
+          "phone": "+923001234575",
+          "status": "Active",
+          "profile_pic": "https://i.pravatar.cc/100?img=7"
+        }
+      ],
+      "participants": 10,
+      "installment_timeline": [
+        {
+          "installment_num": "1st",
+          "installment_date": "August 2025",
+          "installment_duedate": "10 Aug 2025",
+          "installment_total_amount": "5,000",
+          "installment_status": "Completed",
+          "winner": "Sara Khan",
+          "winner_proof": "assets/images/money_receipt_Usman_Ali.png",
+          "summary": {
+            "paidBy": "9/10",
+            "progress": 0.9,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 45,000",
+            "pending": "Rs 5,000",
+            "winner": "Sara Khan - Bank 10 August 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Sara Khan",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "5,000",
+              "pay_date": "11 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            },
+            {
+              "name": "Imran Raza",
+              "amount": "5,000",
+              "pay_date": "10 Aug 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            }
+          ],
+          "defaulters_list": [
+            {
+              "name": "Ayesha Noor",
+              "amount": "5,000",
+              "due_date": "10 Aug 2025",
+              "pay_date": "",
+              "overdue": "5 days",
+              "payment_status": "Defaulter",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            }
+          ]
+        },
+        {
+          "installment_num": "2nd",
+          "installment_date": "September 2025",
+          "installment_duedate": "10 Sep 2025",
+          "installment_total_amount": "5,000",
+          "installment_status": "Completed",
+          "winner": "Usman Ali",
+          "winner_proof": "assets/images/money_receipt_Usman_Ali.png",
+          "summary": {
+            "paidBy": "9/10",
+            "progress": 0.9,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 50,000",
+            "pending": "Rs 0",
+            "winner": "Usman Ali - Easypaisa 10 September 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Sara Khan",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "5,000",
+              "pay_date": "11 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            },
+            {
+              "name": "Imran Raza",
+              "amount": "5,000",
+              "pay_date": "10 Sep 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            }
+          ],
+          "defaulters_list": [
+            {
+              "name": "Ayesha Noor",
+              "amount": "5,000",
+              "due_date": "10 Sep 2025",
+              "pay_date": "",
+              "overdue": "5 days",
+              "payment_status": "Defaulter",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            }
+          ]
+        },
+        {
+          "installment_num": "3rd",
+          "installment_date": "October 2025",
+          "installment_duedate": "10 Oct 2025",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "4th",
+          "installment_date": "November 2025",
+          "installment_duedate": "10 Nov 2025",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "5th",
+          "installment_date": "December 2025",
+          "installment_duedate": "10 Dec 2025",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "6th",
+          "installment_date": "January 2026",
+          "installment_duedate": "10 Jan 2026",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "7th",
+          "installment_date": "February 2026",
+          "installment_duedate": "10 Feb 2026",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "8th",
+          "installment_date": "March 2026",
+          "installment_duedate": "10 Mar 2026",
+          "installment_total_amount": "5,000",
+          "installment_status": "Upcoming",
+          "summary": {
+            "paidBy": "0/10",
+            "progress": 0.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 0",
+            "pending": "Rs 50,000",
+            "winner": ""
+          },
+          "installment_payments": [],
+          "defaulters_list": []
+        }
+      ],
+
+      "payment_details": [
+        {
+          "user_name": "Sara Khan",
+          "method_transfer": "Bank-transfer",
+          "installment_amount": "5,000",
+          "payment_date": "10-08-25",
+          "payment_status": "Paid"
+        },
+        {
+          "user_name": "Usman Ali",
+          "method_transfer": "Easypaisa",
+          "installment_amount": "5,000",
+          "payment_date": "10-08-25",
+          "payment_status": "Paid"
+        },
+        {
+          "user_name": "Ayesha Noor",
+          "method_transfer": "",
+          "installment_amount": "5,000",
+          "payment_date": "",
+          "payment_status": "Pending"
+        }
+      ],
+      "defaulters_list": [
+        {
+          "user_name": "Bilal Ahmed",
+          "overdue": "1 Day",
+          "installment_amount": "5,000",
+          "payment_date": "",
+          "payment_status": "Defaulter"
+        }
+      ],
+      "summary": {
+        "paidBy": "7/10",
+        "progress": 0.7,
+        "paymentsReceivedBy": "Committee Manager",
+        "collected": "Rs 35,000",
+        "pending": "Rs 5,000",
+        "winner": "Sara Khan - Bank 10 August 2025"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Car Committee",
+      "description": "Money Committee",
+      "status": "Finished",
+      "monthly_amount": "20,000",
+      "months_duration": "10",
+      "participants": 12,
+      "start_date": "June 2024",
+      "end_date": "March 2025",
+      "addedCount": 12,
+      "totalCount": 12,
+      "nextDraw": "2025-11-01",
+      "total_amount": "2,40,000",
+      "installment": "20,000",
+      "next_installment": "20,000",
+      "participants_list": [
+        {
+          "id": 1,
+          "name": "Imran Raza",
+          "email": "imran@example.com",
+          "phone": "+923001234575",
+          "status": "Active",
+          "profile_pic": "https://i.pravatar.cc/100?img=7"
+        },
+        {
+          "id": 2,
+          "name": "Nida Fatima",
+          "email": "nida@example.com",
+          "phone": "+923001234576",
+          "status": "Active",
+          "profile_pic": "https://i.pravatar.cc/100?img=8"
+        },
+        {
+          "id": 3,
+          "name": "Zeeshan Akram",
+          "email": "zeeshan@example.com",
+          "phone": "+923001234577",
+          "status": "Active",
+          "profile_pic": "https://i.pravatar.cc/100?img=9"
+        },
+        {
+          "id": 4,
+          "name": "Sara Khan",
+          "email": "sara@example.com",
+          "phone": "+923001234578",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+        },
+        {
+          "id": 5,
+          "name": "Usman Ali",
+          "email": "usman@example.com",
+          "phone": "+923001234579",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+        },
+        {
+          "id": 6,
+          "name": "Ayesha Noor",
+          "email": "ayesha@example.com",
+          "phone": "+923001234580",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+        },
+        {
+          "id": 7,
+          "name": "Ali Hamza",
+          "email": "ali.hamza@example.com",
+          "phone": "+923001234581",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+        },
+        {
+          "id": 8,
+          "name": "M. Bilal",
+          "email": "bilal@example.com",
+          "phone": "+923001234582",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+        },
+        {
+          "id": 9,
+          "name": "Ali Ahmed",
+          "email": "ali.ahmed@example.com",
+          "phone": "+923001234583",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+        },
+        {
+          "id": 10,
+          "name": "M.Kashif",
+          "email": "kashif@example.com",
+          "phone": "+923001234584",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+        },
+        {
+          "id": 11,
+          "name": "Ali Usman",
+          "email": "ali.usman@example.com",
+          "phone": "+923001234585",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+        },
+        {
+          "id": 12,
+          "name": "Naveed Akram",
+          "email": "naveed@example.com",
+          "phone": "+923001234586",
+          "status": "Active",
+          "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+        }
+      ],
+      "installment_timeline": [
+        {
+          "installment_num": "1st",
+          "installment_date": "June 2024",
+          "installment_duedate": "10 Jun 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Imran Raza",
+          "winner_proof": "assets/images/money_receipt_Imran_Raza.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Imran Raza - Bank 10 June 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jun 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "2nd",
+          "installment_date": "July 2024",
+          "installment_duedate": "10 Jul 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Nida Fatima",
+          "winner_proof": "assets/images/money_receipt_Nida_Fatima.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Nida Fatima - Easypaisa 10 July 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jul 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "3rd",
+          "installment_date": "August 2024",
+          "installment_duedate": "10 Aug 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Zeeshan Akram",
+          "winner_proof": "assets/images/money_receipt_Zeeshan_Akram.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Zeeshan Akram - Bank 10 August 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Aug 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "4th",
+          "installment_date": "September 2024",
+          "installment_duedate": "10 Sep 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Sara Khan",
+          "winner_proof": "assets/images/money_receipt_Sara_Khan.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Sara Khan - Cash 10 September 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Sep 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "5th",
+          "installment_date": "October 2024",
+          "installment_duedate": "10 Oct 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Usman Ali",
+          "winner_proof": "assets/images/money_receipt_Usman_Ali.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Usman Ali - Easypaisa 10 October 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Oct 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "6th",
+          "installment_date": "November 2024",
+          "installment_duedate": "10 Nov 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Ayesha Noor",
+          "winner_proof": "assets/images/money_receipt_Ayesha_Noor.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Ayesha Noor - Bank 10 November 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Nov 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "7th",
+          "installment_date": "December 2024",
+          "installment_duedate": "10 Dec 2024",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Ali Hamza",
+          "winner_proof": "assets/images/money_receipt_ali.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Ali Hamza - Bank 10 December 2024"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Dec 2024",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "8th",
+          "installment_date": "January 2025",
+          "installment_duedate": "10 Jan 2025",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "M. Bilal",
+          "winner_proof": "assets/images/money_receipt_bilal.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "M. Bilal - Cash 10 January 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Jan 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "9th",
+          "installment_date": "February 2025",
+          "installment_duedate": "10 Feb 2025",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "Ali Ahmed",
+          "winner_proof": "assets/images/money_receipt_Ali_Ahmed.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "Ali Ahmed - Easypaisa 10 February 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Feb 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        },
+        {
+          "installment_num": "10th",
+          "installment_date": "March 2025",
+          "installment_duedate": "10 Mar 2025",
+          "installment_total_amount": "2,40,000",
+          "installment_status": "Completed",
+          "winner": "M.Kashif",
+          "winner_proof": "assets/images/money_receipt_M_Kashif.png",
+          "summary": {
+            "paidBy": "12/12",
+            "progress": 1.0,
+            "paymentsReceivedBy": "Committee Manager",
+            "collected": "Rs 2,40,000",
+            "pending": "Rs 0",
+            "winner": "M.Kashif - Bank 10 March 2025"
+          },
+          "installment_payments": [
+            {
+              "name": "Imran Raza",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=7"
+            },
+            {
+              "name": "Nida Fatima",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=8"
+            },
+            {
+              "name": "Zeeshan Akram",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://i.pravatar.cc/100?img=9"
+            },
+            {
+              "name": "Sara Khan",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/32.jpg"
+            },
+            {
+              "name": "Usman Ali",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/37.jpg"
+            },
+            {
+              "name": "Ayesha Noor",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/women/33.jpg"
+            },
+            {
+              "name": "Ali Hamza",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/33.jpg"
+            },
+            {
+              "name": "M. Bilal",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Cash",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/34.jpg"
+            },
+            {
+              "name": "Ali Ahmed",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/35.jpg"
+            },
+            {
+              "name": "M.Kashif",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/36.jpg"
+            },
+            {
+              "name": "Ali Usman",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Easypaisa",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/32.jpg"
+            },
+            {
+              "name": "Naveed Akram",
+              "amount": "20,000",
+              "pay_date": "10 Mar 2025",
+              "payment_method": "Bank",
+              "payment_status": "Paid",
+              "profile_pic": "https://randomuser.me/api/portraits/men/38.jpg"
+            }
+          ],
+          "defaulters_list": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+<ion-header>
+  <ion-toolbar  class="app-bg px-3"  >
+     
+    <div class="flex items-center justify-between">
+
+ <div class="profile flex gap-2" >
+
+  <div class="profile-div flex items-center justify-center" routerLink="/tabs/profile" >
+    <ion-icon name="person" class="person" ></ion-icon>
+  </div>
+   
+  <div>
+     <h6 class="m-0 !font-normal" >Hello,</h6>
+     <h6 class="m-0 !font-normal" >Arham Waseem</h6>   
+  </div>
+ 
+</div>
+ 
+  <div class="flex gap-2" >
+   <div class="notifications-div rounded-full flex items-center justify-center" routerLink="/create-committee" >
+    <ion-icon name="add" class="notification"></ion-icon>
+  </div>
+  <div class="notifications-div rounded-full flex items-center justify-center" routerLink="/notifications" >
+    <ion-icon name="notifications" class="notification"></ion-icon>
+  </div>
+ </div>
+
+
+</div>
+
+  </ion-toolbar>
+</ion-header>
+
+
+
+
+<ion-content [fullscreen]="true" class="app-bg ion-padding " style="--padding-top:0px !important" >
+  
+    <!-- header  -->
+ 
+     <!-- header end  -->
+
+      <!-- card -->
+  <!-- <ion-card class="ion-padding  white mt-6" style="--background:#3CB77E;" >
+
+   <div class="flex items-center justify-between">
+         total committees 
+     <div class="flex flex-col items-center" >
+        <ion-text><h6 class="m-0">2</h6></ion-text>
+        <ion-text><h6 class="m-0">Total Committees</h6></ion-text>
+     </div>
+         total committees end
+     
+         Active Committees
+      
+    <div class="flex flex-col items-center" >
+        <ion-text> <h6 class="m-0">1</h6> </ion-text>
+        <ion-text><h6 class="m-0">Active Committees</h6></ion-text>
+     </div>
+           Active Committees End
+    
+  </div>   
+
+   <div class="mt-3">
+    <p class="text-end"  > {{now | date}} , {{currentTime | async | date:"hh:mm:ss a"}}  </p>
+   </div>
+
+
+
+  </ion-card> -->
+      <!-- card -->
+
+ <div class="flex items-center gap-[12px] mt-2 " >
+ 
+ <ion-card class="ion-padding light-green-bg shadow-none rounded-xl"  >
+  <ion-icon class="text-[20px] text-black"  name="layers-outline" > </ion-icon>
+  <h6 class="m-0 text-black !font-normal" >Total Committees</h6>
+  <p class="m-0 pt-1 text-black text-[15px]" >2</p>
+ </ion-card>
+
+ <ion-card class="ion-padding sky-blue-bg shadow-none rounded-xl"  >
+  <ion-icon class="text-[20px] text-black"  name="flash-outline" > </ion-icon>
+  <h6 class="m-0 text-black !font-normal" >Active Committees</h6>
+  <p class="m-0 pt-1 text-black text-[15px]" >1</p>
+ </ion-card>
+
+ </div>
+
+
+
+ <ion-button expand="block"  class="create-committee mt-3  " (click)="createCommittee()">
+    <p class="m-0 text-black capitalize font-normal">Create Committee</p>
+  <ion-icon name="add-circle-outline" class="ml-3 text-black" ></ion-icon>
+ </ion-button>
+
+ <!-- <ion-button expand="block"  class="committee-invites mt-3  " routerLink="/committee-invite">
+    <p class="m-0 text-black capitalize font-normal">Show Invites</p>
+  <ion-icon name="person-add-outline" class="ml-3 text-black" ></ion-icon>
+ </ion-button> -->
+
+   <!-- committee cards -->
+
+  <div class="mt-6" >
+     <h4 class="m-0" >Committees</h4>
+  </div>
+
+     <!-- first card  -->
+
+<div>
+  <div *ngIf="CommitteeList.length > 0">
+    <ion-card *ngFor="let committee of CommitteeList; let i = index" 
+              class="mt-4  rounded-xl shadow-none overflow-hidden border-0 committee-card" 
+              (click)="goToCommitteeDetail(committee.id)">
+      
+      <!-- Header with gradient background -->
+      <div class="relative bg-gradient-to-br from-slate-50 to-gray-100 border-b border-gray-200/50 px-4 py-4">
+        <!-- Status badge - using your original status logic -->
+        <div class="absolute top-3 right-3">
+          <div [ngClass]="{ 'active': committee.status == 'Active' , 'inactive': committee.status == 'Inactive' , 'finished': committee.status == 'Finished'  }" 
+               class="px-3 py-1 rounded-full backdrop-blur-sm"
+               (click)="$event.stopPropagation(); $event.preventDefault();">
+            <p class="m-0 text-[12px] font-medium">{{committee.status}}</p>
+          </div>
+        </div>
+        
+        <!-- Committee name -->
+        <div class="flex items-start justify-between pr-16">
+          <div>
+            <p class="m-0 text-black !text-[16px] !font-normal mb-1 leading-tight">
+              {{committee.name}}
+            </p>
+            <p class="text-gray-600 text-[14px] text-sm opacity-90">
+              Money Committee
+            </p>
+          </div>
+        </div>
+        
+        <!-- Menu icon -->
+        <div class="absolute bottom-1 right-4">
+          <ion-icon name="ellipsis-vertical-outline" 
+                    class="text-gray-700 text-xl opacity-80 hover:opacity-100 cursor-pointer"
+                    (click)="$event.stopPropagation(); openMenu($event, committee)" >
+          </ion-icon>
+        </div>
+      </div>
+      
+      <!-- Main content area with your color scheme -->
+      <div class="bg-[#F9FAFB] px-4 py-4">
+        <!-- Stats row -->
+        <div class="flex items-center justify-between">
+          
+          <!-- Monthly Amount - using your emerald colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#DCFCE7] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="wallet-outline" class="text-emerald-700 text-[18px]"></ion-icon>
+            </div>
+            <p class="text-black text-[13px] [font-variant-numeric:tabular-nums]">
+              {{ committee.monthly_amount }} / M
+            </p>
+          </div>
+          
+          <!-- Duration - using your purple colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#F3E8FF] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="calendar-number-outline" class="text-[18px]" style="color: #9A5ECC;"></ion-icon>
+            </div>
+            <p class="text-black text-[13px] ">
+              {{committee.months_duration}} Months
+            </p>
+          </div>
+          
+          <!-- Participants - using your blue colors -->
+          <div class="flex flex-col items-center flex-1">
+            <div class="w-9 h-9 bg-[#DDEAFA] rounded-xl flex items-center justify-center shadow-none mb-2">
+              <ion-icon name="people-outline" class="text-blue-600 text-[18px]"></ion-icon>
+            </div>
+            <p class="text-black text-[13px]">
+              {{committee.participants}}
+            </p>
+          </div>
+          
+        </div>
+        
+        <!-- Progress bar (optional) -->
+        <!-- <div class="mt-4 pt-3 border-t border-gray-100">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs text-gray-500">Progress</span>
+            <span class="text-xs text-gray-600 font-medium">
+              {{ (committee.status === 'Active') ? 'Ongoing' : committee.status }}
+            </span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-2">
+            <div [ngClass]="{ 
+                   'bg-green-500': committee.status == 'Active',
+                   'bg-gray-400': committee.status == 'Inactive',
+                   'bg-purple-500': committee.status == 'Finished'
+                 }" 
+                 class="h-2 rounded-full transition-all duration-300"
+                 [style.width]="committee.status === 'Finished' ? '100%' : committee.status === 'Active' ? '60%' : '0%'">
+            </div>
+          </div>
+        </div> -->
+      </div>
+      
+    </ion-card>
+  </div>
+  
+  <!-- Empty state -->
+  <div *ngIf="CommitteeList.length == 0" class="text-center py-16">
+    <div class="w-20 h-20 bg-[#F9FAFB] rounded-full flex items-center justify-center mx-auto mb-4">
+      <ion-icon name="people-outline" class="text-gray-400 text-3xl"></ion-icon>
+    </div>
+    <h5 class="text-gray-600 !font-normal mb-2">No Committee Found</h5>
+    <p class="text-gray-400 text-sm">Create your first money committee to get started</p>
+  </div>
+</div> 
+  
+      <!-- first card end -->
+  
+ <ion-popover
+  [isOpen]="!!menuEvent"
+  [event]="menuEvent"
+  reference="event"
+  side="end"
+  alignment="end"
+  [showBackdrop]="true"
+  [backdropDismiss]="true"
+  [dismissOnSelect]="true"
+  (didDismiss)="closeMenu()"
+  style="
+    --min-width: 10rem;
+    --max-width: 10rem;
+    --background: #fff;
+    --border-radius: 14px;
+    --box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  "
+>
+  <ng-template>
+    <div class="py-1">
+      <div
+        class="w-full flex items-center gap-2 px-3 py-2 rounded-lg text-blue-700"
+        (click)="onEdit(selectedCommittee?.id)"
+      >
+        <ion-icon name="create-outline" class="text-[18px]"></ion-icon>
+        <span class="text-sm">Edit</span>
+      </div>
+
+      <div
+        class="w-full flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-red-50 text-red-600"
+        (click)="onRemove(selectedCommittee?.id)"
+      >
+        <ion-icon name="trash-outline" class="text-[18px]"></ion-icon>
+        <span class="text-sm">Remove</span>
+      </div>
+    </div>
+  </ng-template>
+</ion-popover>     
+     
+
+</ion-content>

@@ -1,0 +1,205 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/**
+ * Ionic Dark Mode
+ * -----------------------------------------------------
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+@import "@ionic/angular/css/palettes/dark.system.css";
+
+ion-header ion-toolbar:first-of-type
+{
+  padding-top: var(--safe-area-inset-top);
+}
+
+.custom-toolbar
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 100%;
+}
+.custom-toolbar ion-buttons[slot="start"]
+{
+  position: absolute;
+  left: 0;
+}
+
+.header-ios ion-toolbar:last-of-type {
+    --border-width: 0 0 0px 0 !important;
+    --border-color:transparent;
+    box-shadow: none;
+}
+.header-md {
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+}
+
+.back-button-div{
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: white;
+}
+.app-bg{
+    --background: white;
+}
+
+.back-button-icon{
+ color: black;
+ font-size: 20px;
+}
+
+.white{
+    color:white !important;
+}
+.black{
+ color: black !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+.p-0{
+    padding: 0 !important;
+}
+
+ion-button{
+  --box-shadow: none !important;
+}
+
+ion-button.no-ripple {
+  --ripple-color: transparent;
+  --background-focused: initial;
+  --background-hover: initial;
+  --border-color: initial;
+  --color: inherit; /* optional: اپنے مطلوبہ رنگ کے ساتھ */
+  --box-shadow: none;
+
+  /* hover اور focus پر کوئی تبدیلی نہ ہو */
+  &:hover {
+    --background: initial;
+  }
+
+  &::part(native) {
+    transition: none !important;
+  --ion-ripple-color: transparent;
+  }
+}
+
+
+
+ion-toast.toast-success{
+
+ &::part(container)
+ {
+    background: #DCFCE7 !important;
+    color: black !important;
+    border-radius: 3px !important;
+    overflow: hidden !important;
+    box-sizing: none !important;
+    -webkit-box-shadow:none !important ;
+ }
+
+}
+
+ion-toast.toast-danger{
+
+   &::part(container)
+   {
+     background: red !important;
+     color: black !important;
+     overflow: hidden !important;
+     border-radius: 3px !important;
+     box-shadow: none !important;
+     -webkit-box-shadow:none !important;
+   } 
+}
+
+
+
+ion-button {
+  --border-radius:12px;
+}
+
+.alert-cancel {
+  color: #dc2626 !important;   
+  
+}
+
+
+.alert-exit {
+  color: #16a34a !important;   
+  
+}
+
+ion-modal ion-header ion-toolbar:first-of-type {
+    --padding-top: 0 !important;
+}
+
+.turns-item {
+  --background: #fff;
+  --padding-start: 12px;
+  --inner-padding-end: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-top:12px
+}
+
+.custom-datetime
+{
+  --ion-color-primary: green; --ion-color-primary-contrast: #ffffff;
+}
+
+
+ion-modal{
+ --border-radius: 14px 14px 0px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

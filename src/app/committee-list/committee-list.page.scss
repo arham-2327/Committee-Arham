@@ -1,0 +1,87 @@
+
+.white{
+    color: white !important;
+}
+
+.active
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DCFCE7; color: green; border-radius: 0px 14px;
+}
+.inactive 
+{
+  position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #DDEAFA; color: #155DFC; border-radius: 0px 14px;
+}
+.finished
+{
+    position: absolute; top: -12px; right: -12px; padding: 4px 10px; background: #F3E8FF; color: #7239EB; border-radius: 0px 14px; 
+}
+
+ion-segment{
+    border-radius: 20px;
+    background: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ion-segment-button{
+    padding: 3px 0px;
+   width: 110px;
+  //  --indicator-color: #3CB77E;
+   --indicator-color: #DCFCE7;
+   --indicator-box-shadow:none;
+}
+
+  ion-segment-button.ios {
+    --color: black;
+    --color-checked:black;
+    --border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

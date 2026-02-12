@@ -1,0 +1,180 @@
+.back-button-div{
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: white;
+}
+.app-bg{
+    // --background: #F6F8FA;
+}
+
+.back-button-icon{
+ color: black;
+ font-size: 20px;
+}
+
+.white{
+    color:white !important;
+}
+.black{
+ color: black !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+.p-0{
+    padding: 0 !important;
+}
+.profile-pic-div
+{
+ height: 50px; width: 50px;  border: 1px solid grey;
+}
+
+.white-bg{
+  --background:white;
+}
+.added
+{
+    --background:#DCFCE7;
+    color:green;
+}
+
+/* outer list spacing (optional) */
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* row layout */
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* avatar fixed size */
+.avatar {
+  flex: 0 0 56px;      /* fixed column, no shrinking */
+  height: 56px;
+  // border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar .img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  // border-radius: 50%;
+}
+
+/* middle column grows/shrinks with space */
+.info {
+  flex: 1 1 auto;      /* take remaining space */
+  min-width: 0;        /* REQUIRED for ellipsis inside flex */
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* single-line truncation for long text */
+.name {
+  margin: 0;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6B7280;
+  min-width: 0;        /* allow child ellipsis */
+}
+.line ion-icon {
+  font-size: 16px;
+  color: #9CA3AF;
+}
+.line .text {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* email/phone ellipsis */
+}
+
+/* right column auto-size; pushes to right */
+.actions {
+  margin-left: auto;   /* push actions to right edge */
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.added {
+  --padding-start: 12px;
+  --padding-end: 12px;
+}
+
+
+// @media (max-width: 380px) {
+//   .row {
+//     align-items: flex-start;
+//   }
+//   .actions {
+//     width: 100%;
+//     margin-left: 0;
+//     justify-content: flex-end;
+//     padding-top: 8px;
+//   }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

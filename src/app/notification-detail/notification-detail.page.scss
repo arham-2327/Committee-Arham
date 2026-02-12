@@ -1,0 +1,42 @@
+
+.notification-icon-div
+{
+     height: 150px ;
+     width: 150px;
+     border-radius: 50%;
+     object-fit: cover;
+}
+
+.notification-icon
+{
+    height: 50%;
+    width: 100%;
+}
+
+.notification-header
+{
+     font-family: 'medium';
+     font-size: 15px;
+    line-height: 1.5;
+}
+.notification-detail
+{
+ font-family: 'medium';
+    font-size: 12px;;
+    color: grey;
+     line-height: 1.5;
+}
+.notification-time
+{
+    font-family: 'medium';
+    font-size: 12px;
+    line-height: 1.5;
+     color: silver;
+}
+.fs-4{
+    font-size: 13px;
+}
+
+.grey{
+    color: grey;
+}

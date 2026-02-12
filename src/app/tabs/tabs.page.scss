@@ -1,0 +1,74 @@
+
+
+// ion-tab-button {
+//   --padding-start: 0;
+//   --padding-end: 0;
+//   --padding-top: 0;
+//   --padding-bottom: 0;
+// }
+
+
+.tabs{
+     border-radius: 30px 30px 0px 0px;
+     --background:#F9FAFB;
+}
+
+.tab-icon-div
+{
+    height: 40px; width: 40px; border-radius: 50%;
+}
+.tab-name{
+    display: none;
+}
+.icon{
+    font-size: 20px;
+    color: black;
+}
+
+.active{
+
+    .tab-icon-div{
+        background-color: #DCFCE7;
+    }
+    .tab-name{
+        display: inline-block;
+        padding: 10px 5px;
+        color: black;
+        font-weight: 500;
+        font-size: 13px;
+    }
+    .tab{
+        background-color: white;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+     
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

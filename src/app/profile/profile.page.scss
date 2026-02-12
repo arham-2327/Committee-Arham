@@ -1,0 +1,64 @@
+.back-button-div{
+        box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: white;
+}
+.app-bg{
+    // --background: #F6F8FA;
+}
+
+.back-button-icon{
+ color: black;
+ font-size: 20px;
+}
+
+.white{
+    color:white !important;
+}
+.white-bg{
+    background-color: white !important;
+}
+.black{
+ color: black !important;
+}
+.m-0{
+    margin: 0 !important;
+}
+.p-0{
+    padding: 0 !important;
+}
+
+.profile-div{
+     
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.profile-image-div
+{
+   border: 1px solid grey;
+    display: flex;
+    justify-content: center;
+    height: 130px;
+    width: 130px;
+}
+.profile-image
+{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.option-icon{
+    font-size: 18px;
+    color: #3CB77E ;
+}
+
+
+
+
+
+

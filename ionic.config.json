@@ -1,0 +1,7 @@
+{
+  "name": "Committee-App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

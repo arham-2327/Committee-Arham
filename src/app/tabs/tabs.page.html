@@ -1,0 +1,44 @@
+<ion-tabs>
+  <ion-tab-bar slot="bottom" class="py-1 px-2 tabs">
+    <ion-tab-button tab="home" routerLink="/tabs/home" routerLinkActive="active" >
+      <div class="tab" >
+        <div class="tab-icon-div flex items-center justify-center" >
+      <ion-icon class="icon" name="home"></ion-icon>
+      </div>
+      <p class="tab-name" >Home</p>
+       </div>
+    </ion-tab-button>
+    <ion-tab-button tab="committee-list" routerLink="/tabs/committee-list" routerLinkActive="active">
+     <div class="tab" >
+       <div class="tab-icon-div flex items-center justify-center" >
+      <ion-icon class="icon" name="list"></ion-icon>
+      </div>
+      <p class="tab-name" >Committees</p>
+      </div>
+    </ion-tab-button>
+
+     <!-- <ion-tab-button tab="create-committee" routerLink="/create-committee" routerLinkActive="active">
+     <div class="flex items-center justify-center h-[45px] w-[45px] rounded-full" style="border: 1px solid black;" >
+        <ion-icon name="add-outline" class=" text-[22px] font-medium" ></ion-icon>
+      </div>
+    </ion-tab-button> -->
+
+
+    <ion-tab-button tab="payment" routerLink="/tabs/payment" routerLinkActive="active">
+      <div class="tab" >
+        <div class="tab-icon-div flex items-center justify-center">
+      <ion-icon class="icon" name="wallet"></ion-icon>
+      </div>
+      <p class="tab-name" >Payments</p>
+       </div>
+    </ion-tab-button>
+    <ion-tab-button tab="profile" routerLink="/tabs/profile" routerLinkActive="active">
+      <div class="tab">
+        <div class="tab-icon-div flex items-center justify-center" >
+    <ion-icon class="icon" name="person"></ion-icon>
+    </div>
+      <p class="tab-name" >Profile</p>
+      </div>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-tabs>

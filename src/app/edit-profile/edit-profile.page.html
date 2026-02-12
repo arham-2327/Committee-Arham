@@ -1,0 +1,61 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="app-bg px-3" >
+    <div class="custom-toolbar" > 
+    
+
+     <ion-buttons slot="start" >
+    <ion-button class="back-button-div flex items-center " (click)="goBack()"  >
+      <ion-icon name="chevron-back-outline" class="back-button-icon" ></ion-icon>
+    </ion-button>
+   </ion-buttons>
+    <ion-title > <p class="m-0 text-center text-[16px]"> Edit Profile </p> </ion-title>
+  </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="app-bg" >
+  
+<div  class="flex justify-center pt-2" >  
+<div class="profile-image-div flex items-center justify-center rounded-xl" >
+  <img *ngIf="editProfile.profile_pic" [src]="editProfile.profile_pic"  class="profile-image rounded-xl" alt="">
+  <img *ngIf="!editProfile.profile_pic" src="https://i.pravatar.cc/100?img=12"  class="profile-image rounded-xl" alt="">
+</div>
+ </div>
+  
+ <div  class="camera-icon-div flex rounded-xl items-center justify-center" (click)="takePicture()"   >
+  <ion-icon name="camera-outline" class="camera-icon" ></ion-icon>
+ </div>
+
+
+
+ <section class="py-10 px-5">
+   
+  <div>
+    <ion-label for="" class="text-[14px]" type="text" > Full Name: </ion-label>
+    <ion-input class="fields"  [(ngModel)]="editProfile.name"  ></ion-input>
+  </div>
+
+  <div class="mt-2" >
+    <ion-label for="" class="text-[14px]"  > Phone Number: </ion-label>
+    <ion-input  class="fields" type="number" [(ngModel)]="editProfile.phone" inputmode="numeric"></ion-input>
+  </div>
+
+  <div class="mt-2" >
+    <ion-label for="" type="text" class="text-[14px]" > Email: </ion-label>
+    <ion-input  class="fields"  [readonly]="true" [(ngModel)]="editProfile.email"  ></ion-input>
+  </div>
+
+
+  <ion-button (click)="saveChanges()"  class=" mt-4 " style="--padding-top:15px ; --padding-bottom:15px;" expand="block" shape="round"  >
+    <p class="text-black capitalize font-normal"  > Save Changes </p>
+  </ion-button>
+
+ </section>
+
+
+
+
+
+
+
+</ion-content>
